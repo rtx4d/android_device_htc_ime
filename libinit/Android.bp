@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_static {
+    name: "libinit_ime",
+    recovery_available: true,
+    shared_libs: ["libbase"],
+    srcs: ["init_ime.cpp"],
+    include_dirs: ["system/core/init"],
+}
