@@ -86,8 +86,13 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libhidlbase.so', 'libhidlbase-v32.so'),
     'vendor/lib64/libgoodixfingerprintd_binder.so': blob_fixup()
         .add_needed('libbinder_shim.so'),
-    ('vendor/lib64/libsnsdiaglog.so', 'vendor/lib/libssc.so', 'vendor/lib64/libssc.so', 'vendor/bin/sensors.qti', 'vendor/lib/hw/camera.qcom.so'): blob_fixup()
+    ('vendor/lib64/libsnsdiaglog.so', 'vendor/lib/libssc.so', 'vendor/lib64/libssc.so', 'vendor/bin/sensors.qti'): blob_fixup()
         .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-v29.so'),
+    'vendor/lib/hw/camera.qcom.so': blob_fixup()
+        .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-v29.so')
+        .add_needed('libcamx_shim.so')
+        .sig_replace('F0 B5 8B B0 22 4F 05 46 23 4A 24 4B 0C 46 80 21',
+                     '70 47 00 BF 22 4F 05 46 23 4A 24 4B 0C 46 80 21'),
     'vendor/lib/hw/audio.primary.sdm845.so': blob_fixup()
         .add_needed('libprocessgroup.so')
         .replace_needed('libtinycompress_vendor.so', 'libtinycompress.so'),
