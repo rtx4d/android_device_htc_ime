@@ -161,13 +161,6 @@ firmware_directories /vendor/firmware_mnt/image/
 /dev/flood                0660   system     system
 /dev/rtmv20               0660   system     system
 
-#permissions for Elliptics
-/dev/elliptic0            0666   root       root
-/dev/elliptic1            0666   root       root
-
-#permissions for audio intelligo
-/dev/intelligo            0660   system     audio
-
 #permissions for TAS
 /dev/tiload_node          0660   system     system
 

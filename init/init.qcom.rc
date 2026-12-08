@@ -66,9 +66,6 @@ on fs
     wait /dev/block/platform/soc/1d84000.ufshc
     symlink /dev/block/platform/soc/1d84000.ufshc /dev/block/bootdevice
 
-    start logic_volume
-    wait /dev/block/logic_data
-
     mount_all /vendor/etc/fstab.qcom
     mkdir /mnt/vendor/persist 0771 root system
     chown root system /mnt/vendor/persist
@@ -457,10 +454,6 @@ on property:sys.boot_completed=1
 on property:persist.debug.trace=1
     mkdir /data/core 0777 root root
     write /proc/sys/kernel/core_pattern "/data/core/%E.%p.%e"
-
-service logic_volume /vendor/bin/logic_volume -f /vendor/etc/logic_volume.conf 
-    disabled
-    oneshot
 
 service vendor.qrtr-ns /vendor/bin/qrtr-ns -f
     class core

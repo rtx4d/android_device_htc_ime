@@ -22,7 +22,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/smartisan/trident',
+    'device/htc/ime',
     'hardware/qcom-caf/common/libqti-perfd-client',
     'hardware/qcom-caf/sdm845',
     'hardware/qcom-caf/wlan',
@@ -126,8 +126,8 @@ blob_fixups: blob_fixups_user_type = {
 }  # fmt: skip
 
 module = ExtractUtilsModule(
-    'trident',
-    'smartisan',
+    'ime',
+    'htc',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,

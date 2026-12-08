@@ -5,7 +5,7 @@
 //
 
 android_app {
-    name: "SmartisanDoze",
+    name: "HTCDoze",
 
     srcs: ["src/**/*.java"],
     resource_dirs: ["res"],

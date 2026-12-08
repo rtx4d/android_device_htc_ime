@@ -29,8 +29,5 @@ on fs
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
 
-    exec u:r:logic_volume:s0 -- /bin/logic_volume -f /etc/logic_volume.conf
-    wait /dev/block/logic_data
-
 on init
     setprop sys.usb.configfs 1

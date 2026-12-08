@@ -1,6 +1,6 @@
 [
   {
-    "repository": "android_kernel_smartisan_sdm845",
-    "target_path": "kernel/smartisan/sdm845"
+    "repository": "android_kernel_htc_sdm845",
+    "target_path": "kernel/htc/sdm845"
   }
 ]

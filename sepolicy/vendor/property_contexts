@@ -8,7 +8,6 @@ persist.debug.sf.showfps    u:object_r:camera_dbg_prop:s0
 persist.vendor.camera.      u:object_r:camera_prop:s0
 vidhance.                   u:object_r:camera_prop:s0
 persist.camera.expose.aux   u:object_r:vendor_camera_prop:s0
-ro.product.codename         u:object_r:camera_ro_prop:s0
 
 # Charger
 persist.chg.                u:object_r:hvdcp_opti_prop:s0

@@ -4,7 +4,7 @@
 //
 
 cc_library_static {
-    name: "librecovery_updater_trident",
+    name: "librecovery_updater_ime",
     include_dirs: [
         "bootable/deprecated-ota/edify/include",
         "bootable/recovery",
