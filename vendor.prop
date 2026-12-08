@@ -3,12 +3,13 @@ af.fast_track_multiplier=1
 audio.deep_buffer.media=true
 audio.offload.min.duration.secs=30
 audio.offload.video=true
-persist.vendor.audio.fluence.speaker=false
+persist.vendor.audio.fluence.speaker=true
 persist.vendor.audio.fluence.voicecall=true
 persist.vendor.audio.fluence.voicerec=false
+persist.vendor.audio.headset.anc.type=feedback
 persist.vendor.audio.ras.enabled=false
 ro.af.client_heap_size_kbyte=7168
-ro.vendor.audio.sdk.fluencetype=fluence
+ro.vendor.audio.sdk.fluencetype=none
 ro.vendor.audio.sdk.ssr=false
 vendor.audio.tunnel.encode=false
 vendor.voice.path.for.pcm.voip=true
@@ -16,7 +17,7 @@ vendor.audio.volume.headset.gain.depcal=true
 vendor.audio.adm.buffering.ms=2
 vendor.audio.dolby.ds2.enabled=false
 vendor.audio.dolby.ds2.hardbypass=false
-vendor.audio.enable.dp.for.voice=true
+vendor.audio.enable.dp.for.voice=false
 vendor.audio.flac.sw.decoder.24bit=true
 vendor.audio.feature.a2dp_offload.enable=true
 vendor.audio.feature.afe_proxy.enable=true
@@ -61,18 +62,18 @@ vendor.audio.feature.wsa.enable=false
 vendor.audio.feature.audiozoom.enable=false
 vendor.audio.feature.snd_mon.enable=true
 vendor.audio_hal.in_period_size=144
-vendor.audio.hal.output.suspend.supported=false
+vendor.audio.hal.output.suspend.supported=true
 vendor.audio_hal.period_size=192
 vendor.audio_hal.period_multiplier=3
 vendor.audio.hw.aac.encoder=true
 vendor.audio.noisy.broadcast.delay=600
-vendor.audio.offload.buffer.size.kb=32
+vendor.audio.offload.buffer.size.kb=1024
 vendor.audio.offload.gapless.enabled=true
 vendor.audio.offload.multiaac.enable=true
 vendor.audio.offload.multiple.enabled=true
 vendor.audio.offload.passthrough=false
 vendor.audio.offload.pstimeout.secs=3
-vendor.audio.offload.track.enable=false
+vendor.audio.offload.track.enable=true
 vendor.audio.offload.buffer.duration.enabled=true
 vendor.audio.parser.ip.buffer.size=262144
 vendor.voice.path.for.pcm.voip=true
@@ -107,12 +108,13 @@ persist.vendor.btstack.enable.splita2dp=true
 persist.vendor.qcom.bluetooth.soc=cherokee
 ro.bluetooth.emb_wp_mode=false
 ro.bluetooth.wipower=false
-ro.vendor.bt.bdaddr_path=/mnt/vendor/persist/bd_addr.txt
+ro.vendor.bt.bdaddr_path=/sys/module/htc_bdaddress/parameters/bdaddress
 vendor.bluetooth.soc=cherokee
 vendor.qcom.bluetooth.soc=cherokee
 
 # Camera
 persist.camera.gyro.disable=0
+persist.camera.tuning_spec=htc
 
 # Charger
 ro.charger.enable_suspend=true
@@ -129,6 +131,7 @@ ro.crypto.volume.filenames_mode=aes-256-cts
 
 # Display post-processing
 ro.vendor.display.cabl=2
+vendor.display.enable_default_color_mode=1
 
 # DRM
 drm.service.enabled=true
