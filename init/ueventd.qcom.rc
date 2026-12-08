@@ -432,3 +432,9 @@ firmware_directories /vendor/firmware_mnt/image/
 
 # Charger
 /sys/class/power_supply/battery   charging_enabled         0660    system    system
+
+# FPC fingerprint
+/sys/devices/platform/soc/soc:fp_fpc*        irq                    0600  system system
+/sys/devices/platform/soc/soc:fp_fpc*        wakeup_enable          0200  system system
+/sys/devices/platform/soc/soc:fp_fpc*        hal_footprint          0200  system system
+/sys/devices/platform/soc/soc:fp_fpc*        fp_charger_control     0200  system system

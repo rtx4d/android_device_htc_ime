@@ -154,3 +154,9 @@ if [ -f /sys/class/kgsl/kgsl-3d0/gpu_available_frequencies ]; then
     gpu_freq=`cat /sys/class/kgsl/kgsl-3d0/gpu_available_frequencies` 2> /dev/null
     setprop vendor.gpu.available_frequencies "$gpu_freq"
 fi
+
+if [ -c /dev/goodix_fp ]; then
+    setprop vendor.fingerprint.sensor goodix
+else
+    setprop vendor.fingerprint.sensor fpc
+fi

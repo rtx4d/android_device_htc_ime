@@ -1,6 +1,58 @@
-on boot
-    chmod 0644 /dev/goodix_fp
+# Fingerprint
+on early-init && property:ro.boot.fpsensor=fpc1272
+    setprop ro.hardware.fingerprint fpc
+
+on early-init && property:ro.boot.fpsensor=gf5288
+    setprop ro.hardware.fingerprint goodix
+
+on property:vendor.fingerprint.sensor=* && property:ro.boot.fpsensor=
+    setprop ro.hardware.fingerprint ${vendor.fingerprint.sensor}
+
+on init
+    # Edge Sense
+    chown system system /dev/snt8100fsr
+    chmod 0644 /dev/snt8100fsr
+
+    # Nanohub
+    chown system system /sys/class/nanohub/nanohub/reset
+    chmod 0220 /sys/class/nanohub/nanohub/reset
+    chown system system /dev/nanohub
+    chmod 0640 /dev/nanohub
+    chown system system /dev/nanohub_comms
+    chmod 0640 /dev/nanohub_comms
+
+    # Vibrator
+    chown system system /sys/class/leds/vibrator/applyK
+
+on fs
+    # Fingerprint
     chown system system /dev/goodix_fp
+
+on late-fs
+    # Radio SMEM
+    write /sys/module/htc_radio_smem/parameters/rom_ver 2.50.709.3
+
+on post-fs
+    # Nanohub
+    chown root system /mnt/vendor/persist/sensorcal.json
+    chmod 0660 /mnt/vendor/persist/sensorcal.json
+    start vendor.flash-nanohub-fw
+
+on post-fs-data
+    # Edge Sense
+    mkdir /data/misc/edge 0770 root system
+
+    # Fingerprint
+    mkdir /data/vendor/fpc 0770 system system
+    mkdir /data/vendor/goodix 0770 system system
+
+    # Nanohub
+    mkdir /data/vendor/sensor 0770 root system
+
+on boot
+    # Laser
+    chown camera camera /sys/devices/virtual/htc_laser/laser/enable_ps_sensor
+
     chmod 0644 /sys/class/dual_role_usb/otg_default/data_role
 
     # Wifi firmware reload path
@@ -11,6 +63,12 @@ on charger
     start vendor.power_off_alarm
     setprop vendor.usb.controller a600000.dwc3
     setprop sys.usb.configfs 1
+
+service vendor.flash-nanohub-fw /vendor/bin/nanoapp_cmd download
+    user root
+    group system
+    disabled
+    oneshot
 
 service vendor.hvdcp_opti /vendor/bin/hvdcp_opti
     class main
