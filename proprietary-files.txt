@@ -1,8 +1,18 @@
-# Device proprietary files - from 7.2.0.3-202103112009-user-trd | SMARTISAN/trident/trident:8.1.0/OPM1.171019.026/1615464674:user/dev-keys
+# Device proprietary files - from 2.50.709.3 | htc/imedugl_00709/htc_imedugl:9/PQ2A.190205.003/1099005.3:user/release-keys
 # Unresolved symbols:
-# libimgcmp_jni - _ZN7android6bitmap10toSkBitmapExP8SkBitmap _ZN8SkBitmapC1Ev _ZN8SkBitmapD1Ev _ZNK8SkBitmap7getAddrEii jniRegisterNativeMethods
+# libcamerapp - __aeabi_idiv __aeabi_idivmod __aeabi_l2d __aeabi_ldivmod __aeabi_uidiv __aeabi_uidivmod __aeabi_uldivmod
+# libmmcamera_faceproc - __aeabi_memcpy __aeabi_memset __gnu_Unwind_Find_exidx
 
 # ACDB
+vendor/etc/acdbdata/Bluetooth_cal.acdb
+vendor/etc/acdbdata/Codec_cal.acdb
+vendor/etc/acdbdata/General_cal.acdb
+vendor/etc/acdbdata/Global_cal.acdb
+vendor/etc/acdbdata/Handset_cal.acdb
+vendor/etc/acdbdata/Hdmi_cal.acdb
+vendor/etc/acdbdata/Headset_cal.acdb
+vendor/etc/acdbdata/Speaker_cal.acdb
+vendor/etc/acdbdata/adsp_avs_config.acdb
 vendor/etc/acdbdata/MTP/MTP_Bluetooth_cal.acdb
 vendor/etc/acdbdata/MTP/MTP_Codec_cal.acdb
 vendor/etc/acdbdata/MTP/MTP_General_cal.acdb
@@ -21,7 +31,6 @@ vendor/etc/acdbdata/QRD/QRD_Hdmi_cal.acdb
 vendor/etc/acdbdata/QRD/QRD_Headset_cal.acdb
 vendor/etc/acdbdata/QRD/QRD_Speaker_cal.acdb
 vendor/etc/acdbdata/QRD/QRD_workspaceFile.qwsp
-vendor/etc/acdbdata/adsp_avs_config.acdb
 vendor/lib/libacdbloader.so
 
 # ADSP - from SHIFT6MQ.SOS.3.3.G.20210726-RELEASE
@@ -35,29 +44,23 @@ vendor/lib64/libadsprpc.so|87f3fd81dbb5dc5c2c55f2ad210380589d76730b
 # ADSP modules
 vendor/lib/rfsa/adsp/capi_v2_aptX_Classic.so
 vendor/lib/rfsa/adsp/capi_v2_aptX_HD.so
-vendor/lib/rfsa/adsp/dirac_resource.so
-vendor/lib/rfsa/adsp/libBeautyShot_skel.so
 vendor/lib/rfsa/adsp/libFastRPC_UTF_Forward_skel.so
-vendor/lib/rfsa/adsp/libSuperSensor_skel.so
 vendor/lib/rfsa/adsp/libVC1Dec.so
 vendor/lib/rfsa/adsp/libVC1DecDsp_skel.so
 vendor/lib/rfsa/adsp/libapps_mem_heap.so
-vendor/lib/rfsa/adsp/libarcsoft_dualcam_refocus_skel.so
-vendor/lib/rfsa/adsp/libdirac-capiv2.so
 vendor/lib/rfsa/adsp/libdspCV_skel.so
 vendor/lib/rfsa/adsp/libdsp_streamer_add_constant.so
 vendor/lib/rfsa/adsp/libdsp_streamer_skel.so
-vendor/lib/rfsa/adsp/libexternal_dog_skel.so
 vendor/lib/rfsa/adsp/libfastcvadsp.so
 vendor/lib/rfsa/adsp/libfastcvdsp_skel.so
-vendor/lib/rfsa/adsp/libhexagon_nn_skel.so
-vendor/lib/rfsa/adsp/libhvxMathVIO.so
 vendor/lib/rfsa/adsp/libscveBlobDescriptor_skel.so
+vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so
 vendor/lib/rfsa/adsp/libscveT2T_skel.so
+vendor/lib/rfsa/adsp/libsns_device_mode_skel.so
 vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
 
 # Audio
-vendor/lib/hw/audio.primary.sdm845.so|2dfdb5c726ae37093623ab8bea5fd6305c1fbe52
+vendor/lib/hw/audio.primary.sdm845.so
 vendor/lib/libacdb-fts.so
 vendor/lib/libacdbrtac.so
 vendor/lib/libadiertac.so
@@ -65,16 +68,26 @@ vendor/lib/libaudcal.so
 vendor/lib/libaudioalsa.so
 vendor/lib/libaudio_log_utils.so
 vendor/lib/libaudioparsers.so
+vendor/lib/libbthost_if.so
+vendor/lib/libcsd-client.so
 vendor/lib/libqtigef.so
 
 # Audio FX modules
-system/etc/permissions/audiosphere.xml
-system/framework/audiosphere.jar
+vendor/lib/soundfx/libadaptsoundse.so
+vendor/lib/soundfx/libadaptsoundsehw.so
 vendor/lib/soundfx/libasphere.so
+vendor/lib/soundfx/liblimitercopp.so
+vendor/lib/soundfx/liblimitercopphw.so
+vendor/lib/soundfx/libqcbassboost.so
+vendor/lib/soundfx/libqcreverb.so
+vendor/lib/soundfx/libqcvirt.so
 vendor/lib/soundfx/libshoebox.so
 
 # Audio firmware
-vendor/firmware/debussy.bin
+vendor/etc/TAS2557_A.ftcfg
+vendor/etc/TAS2557_B.ftcfg
+vendor/firmware/tas2557s_uCDSP.bin
+vendor/firmware/tas2557s_uCDSP_PG21.bin
 
 # Bluetooth - from PNX - PNX_00WW_FIH-user-11-RKQ1.200906.002-00WW_6_21F-release-keys
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti|275aeb202001803c6bd6d632bf7958c8775468ad
@@ -104,61 +117,32 @@ vendor/lib64/libcdsprpc.so|8d2367670421a90ccd375624e7c16868abdd65c1
 vendor/lib64/libsdsprpc.so|5837406a179e8964aac9d3752d18e5b51ac7e0b7
 vendor/lib64/libsysmon_cdsp_skel.so|e16a11b61e4ce3802211ad1d0572df64cf2ed14b
 
-# Camera configs
-system/etc/vstab_db_0_1080p_video_30fps.config:vendor/etc/vstab_db_0_1080p_video_30fps.config
-system/etc/vstab_db_0_1080p_video_60fps.config:vendor/etc/vstab_db_0_1080p_video_60fps.config
-system/etc/vstab_db_0_4k_video_30fps.config:vendor/etc/vstab_db_0_4k_video_30fps.config
-system/etc/vstab_db_0_720p_video_30fps.config:vendor/etc/vstab_db_0_720p_video_30fps.config
-system/etc/vstab_db_1_1080p_video_30fps.config:vendor/etc/vstab_db_1_1080p_video_30fps.config
-system/etc/vstab_db_1_720p_video_30fps.config:vendor/etc/vstab_db_1_720p_video_30fps.config
-vendor/etc/camera/sensor_denoise_table/imx363/ISO270_2944X2944.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO270_4032X2016.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO270_4032X2268.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO270_4032X3024.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO400_2944X2944.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO400_4032X2016.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO400_4032X2268.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO400_4032X3024.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO560_2944X2944.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO560_4032X2016.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO560_4032X2268.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO560_4032X3024.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO720_2944X2944.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO720_4032X2016.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO720_4032X2268.ncf
-vendor/etc/camera/sensor_denoise_table/imx363/ISO720_4032X3024.ncf
-vendor/etc/camera/camxoverridesettings.txt
-
 # Camera lib
-vendor/lib/camera/components/com.arcsoft.node.capturebokeh.so
-vendor/lib/camera/components/com.arcsoft.node.realtimebokeh.so
-vendor/lib/camera/components/com.inv.node.eis.so|6454392b5fcc0ec6d904048b0d18a94cccbfe174
+vendor/lib/camera/components/com.htc.node.capture_bokeh.so
+vendor/lib/camera/components/com.htc.node.capturesat.so
+vendor/lib/camera/components/com.htc.node.previewsat.so
+vendor/lib/camera/components/com.htc.node.realtimebokeh.so
+vendor/lib/camera/components/com.htc.node.videoeis.so
+vendor/lib/camera/components/com.qti.camx.chiiqutils.so
 vendor/lib/camera/components/com.qti.eisv2.so
 vendor/lib/camera/components/com.qti.eisv3.so
 vendor/lib/camera/components/com.qti.hvx.addconstant.so
 vendor/lib/camera/components/com.qti.hvx.binning.so
-vendor/lib/camera/components/com.qti.node.arc_mfnr.so
 vendor/lib/camera/components/com.qti.node.dummyrtb.so
 vendor/lib/camera/components/com.qti.node.dummysat.so
 vendor/lib/camera/components/com.qti.node.eisv2.so
 vendor/lib/camera/components/com.qti.node.eisv3.so
 vendor/lib/camera/components/com.qti.node.gpu.so
 vendor/lib/camera/components/com.qti.node.memcpy.so
-vendor/lib/camera/components/com.qti.node.panorama.so
 vendor/lib/camera/components/com.qti.node.remosaic.so
-vendor/lib/camera/components/com.qti.node.smzslpreview.so
-vendor/lib/camera/components/com.qti.node.smzslsnapshot.so
-vendor/lib/camera/components/com.qti.node.snapshot_superzoom.so
 vendor/lib/camera/components/com.qti.node.stich.so
-vendor/lib/camera/components/com.qti.node.swregistration.so
-vendor/lib/camera/components/com.qti.node.tt_hdr.so
-vendor/lib/camera/components/com.qti.node.videozoom.so
 vendor/lib/camera/components/com.qti.stats.aec.so
 vendor/lib/camera/components/com.qti.stats.af.so
 vendor/lib/camera/components/com.qti.stats.afd.so
 vendor/lib/camera/components/com.qti.stats.asd.so
 vendor/lib/camera/components/com.qti.stats.awb.so
 vendor/lib/camera/components/com.qti.stats.awbwrapper.so
+vendor/lib/camera/components/com.qti.stats.htcpdlib_imx351.so
 vendor/lib/camera/components/com.qti.stats.pdlib.so
 vendor/lib/camera/components/com.qti.stats.pdlibsony.so
 vendor/lib/camera/components/com.qti.stats.pdlibwrapper.so
@@ -166,82 +150,74 @@ vendor/lib/camera/components/com.qtistatic.stats.aec.so
 vendor/lib/camera/components/com.qtistatic.stats.af.so
 vendor/lib/camera/components/com.qtistatic.stats.awb.so
 vendor/lib/camera/components/com.qtistatic.stats.pdlib.so
+vendor/lib/camera/com.htc.sensor.imx351.so
+vendor/lib/camera/com.htc.sensor.imx363.so
+vendor/lib/camera/com.htc.sensor.s5k4h9m.so
+vendor/lib/camera/com.htc.sensor.s5k4h9s.so
 vendor/lib/camera/com.qti.sensor.imx318.so
-vendor/lib/camera/com.qti.sensor.imx350.so
 vendor/lib/camera/com.qti.sensor.imx362.so
-vendor/lib/camera/com.qti.sensor.imx363.so
+vendor/lib/camera/com.qti.sensor.imx386.so
 vendor/lib/camera/com.qti.sensor.ov12a10.so
 vendor/lib/camera/com.qti.sensor.ov13855.so
 vendor/lib/camera/com.qti.sensor.ov13880.so
 vendor/lib/camera/com.qti.sensor.ov8856.so
-vendor/lib/camera/com.qti.sensor.s5k2x7sp.so
-vendor/lib/camera/com.qti.sensormodule.ofilm_imx350.bin
-vendor/lib/camera/com.qti.sensormodule.ofilm_imx363.bin
-vendor/lib/camera/com.qti.sensormodule.ofilm_s5k2x7sp.bin
-vendor/lib/camera/com.qti.sensormodule.sunny_imx350.bin
-vendor/lib/camera/com.qti.sensormodule.sunny_imx363.bin
-vendor/lib/camera/com.qti.sensormodule.sunny_s5k2x7sp.bin
+vendor/lib/camera/com.qti.sensor.s5k2l7.so
+vendor/lib/camera/com.qti.sensormodule.liteon_imx362.bin
+vendor/lib/camera/com.qti.sensormodule.ofilm_imx376.bin
+vendor/lib/camera/com.qti.sensormodule.ofilm_ov12a10.bin
+vendor/lib/camera/com.qti.sensormodule.ofilm_ov13855.bin
+vendor/lib/camera/com.qti.sensormodule.ofilm_ov13880.bin
+vendor/lib/camera/com.qti.sensormodule.samsung_s5k4h9m.bin
+vendor/lib/camera/com.qti.sensormodule.samsung_s5k4h9s.bin
+vendor/lib/camera/com.qti.sensormodule.semco_imx386.bin
+vendor/lib/camera/com.qti.sensormodule.sony_imx351.bin
+vendor/lib/camera/com.qti.sensormodule.sony_imx363.bin
+vendor/lib/camera/com.qti.sensormodule.sunny_s5k2l7.bin
+vendor/lib/camera/com.qti.sensormodule.truly_ov8856.bin
+vendor/lib/camera/com.qti.tuned.altek1_imx577.bin
+vendor/lib/camera/com.qti.tuned.altek_imx577.bin
 vendor/lib/camera/com.qti.tuned.default.bin
-vendor/lib/camera/com.qti.tuned.ofilm_imx350.bin
-vendor/lib/camera/com.qti.tuned.ofilm_imx363.bin
-vendor/lib/camera/com.qti.tuned.ofilm_s5k2x7sp.bin
-vendor/lib/camera/com.qti.tuned.sunny_imx350.bin
-vendor/lib/camera/com.qti.tuned.sunny_imx363.bin
-vendor/lib/camera/com.qti.tuned.sunny_s5k2x7sp.bin
+vendor/lib/camera/com.qti.tuned.imx351.bin
+vendor/lib/camera/com.qti.tuned.imx363.bin
+vendor/lib/camera/com.qti.tuned.liteon_imx318.bin
+vendor/lib/camera/com.qti.tuned.liteon_imx362.bin
+vendor/lib/camera/com.qti.tuned.ofilm_ov12a10.bin
+vendor/lib/camera/com.qti.tuned.ofilm_ov13880.bin
+vendor/lib/camera/com.qti.tuned.s5k4h9m.bin
+vendor/lib/camera/com.qti.tuned.s5k4h9s.bin
+vendor/lib/camera/com.qti.tuned.semco_imx258.bin
+vendor/lib/camera/com.qti.tuned.semco_imx386.bin
+vendor/lib/camera/com.qti.tuned.sunny_s5k2l7.bin
 vendor/lib/camera/fdconfigpreview.bin
 vendor/lib/camera/fdconfigpreviewlite.bin
 vendor/lib/camera/fdconfigvideo.bin
 vendor/lib/camera/fdconfigvideolite.bin
-vendor/lib/camera/imx258tuned.bin
-vendor/lib/camera/systemdefault.bin
+vendor/lib/camera/titan17x_usecases.bin
 
 # Camera firmware
 vendor/firmware/CAMERA_ICP.elf
 
 # Camera core
-system/lib/libarcsoft_beautyshot.so:vendor/lib/libarcsoft_beautyshot.so|63f62c678b85ab328780d05c5d71250d66b12c8a
-system/lib/libarcsoft_dualcam_refocus.so:vendor/lib/libarcsoft_dualcam_refocus.so|603916e042324808b9eb6fb8b9709934a3b254f3
-system/lib/libarcsoft_high_dynamic_range.so:vendor/lib/libarcsoft_high_dynamic_range.so|a1dcfc0a12f5f5b6df705c305135e02215787306
-system/lib/libarcsoft_low_light_shot.so:vendor/lib/libarcsoft_low_light_shot.so|57d6a06dd10b704f4cc75028f447adfc09579d51
-system/lib/libarcsoft_mpbase_sm.so:vendor/lib/libarcsoft_mpbase_sm.so;FIX_SONAME|a77a3ce8fe64353379445a4095dc03a8c28e010b
-system/lib/libarcsoft_picselfie_algorithm.so:vendor/lib/libarcsoft_picselfie_algorithm.so|aee86c5d86b1aa5bf74ed4dc2a3ff08c1f19efbb
-system/lib/libarcsoft_smart_denoise.so:vendor/lib/libarcsoft_smart_denoise.so|c658a2900ddbb3a1e27a933c9cfedb9274c82a8b
-system/lib/libbeauty_momo_sm.so:vendor/lib/libbeauty_momo_sm.so|3465471c629e089b369bb90a7cd891b651487b17
-system/lib/libgnustl_shared.so:vendor/lib/libgnustl_shared.so
-system/lib/libimgcmp_jni.so:vendor/lib/libimgcmp_jni.so;DISABLE_CHECKELF|6eaad300ce7423e154cb32e4f42a985bee0c68d3
-system/lib/libmmcv_sm.so:vendor/lib/libmmcv_sm.so|58ebfe2ee88a6deb69a94da62dba96d88b06c90e
-system/lib/libmmcamera_dbg.so:vendor/lib/libmmcamera_dbg.so|2da2ac5393a8666693917bb72502e656707e8e9b
-system/lib/libmmcamera_hdr_tt_lib.so:vendor/lib/libmmcamera_hdr_tt_lib.so
-system/lib/libmpbase.so:vendor/lib/libmpbase.so
-system/lib/libnative-lib.so:vendor/lib/libnative-lib.so|a8356c3ee6c79f473d0918a9ec9ac7efcafa10d0
-system/lib/libvideoprocess.so:vendor/lib/libvideoprocess.so|6533805847c3579a07c9f61da4ddbdf79b72f371
-system/lib/libqcbor.so:vendor/lib/libqcbor.so
-system/lib/libsmart_autohdr.so:vendor/lib/libsmart_autohdr.so
-system/lib/libsmcinvokecred.so:vendor/lib/libsmcinvokecred.so
-system/lib/libsmcv.so:vendor/lib/libsmcv.so
-system/lib/libSNPE.so:vendor/lib/libSNPE.so|998fad60f5b0f4d651d0eb81578faef243e0b355
-system/lib/libsnpe_loader.so:vendor/lib/libsnpe_loader.so|98f1410a76d91b10c47bc2ec5d098496bb5bcdd2
-system/lib/libsymphony-cpu.so:vendor/lib/libsymphony-cpu.so
-system/lib/libsymphonypower.so:vendor/lib/libsymphonypower.so
-system/lib/libtiff.so:vendor/lib/libtiff.so
-system/lib/libtt_panorama.so:vendor/lib/libtt_panorama.so|46cf4ff661623b1a7002298ad37fa9745e694a4c
-system/lib/libyuvutils_sm.so:vendor/lib/libyuvutils_sm.so|2a9dbee243daa02c1a551577e9cd77d4dbc36394
-vendor/lib/hw/camera.qcom.so|c469c6e0410320d39a245271198927e90c4162d8
+vendor/lib/hw/camera.qcom.so
 vendor/lib/hw/com.qti.chi.override.so
-vendor/lib/libSensorManagerHAL.so
-vendor/lib/libarcintegration.so
+vendor/lib/libarcsoft_beautyshot.so
+vendor/lib/libarcsoft_dualcam_refocus.so
+vendor/lib/libarcsoft_dualcam_refocus_front.so
+vendor/lib/libarcsoft_dualcam_refocus_rear_t.so
+vendor/lib/libawb_calibration.so
+system/lib/libcamera_client.so:vendor/lib/libcamera_client.so;MODULE_SUFFIX=_vendor
+vendor/lib/libcamerapp.so;DISABLE_CHECKELF
 vendor/lib/libcamxfdalgov7.so
 vendor/lib/libcamxfdengine.so
 vendor/lib/libcamxstatscore.so
 vendor/lib/libcamxtintlessalgo.so
 vendor/lib/libcom.qti.chinodeutils.so
-vendor/lib/libmms_gyro_vstab.so|0ecf89275a83cc616eec2da013a2b37fc93e93ca
-vendor/lib/libmms_gyro_vstab_auth.so|c29f461d26a5ea5579405119fdda83fba846814c
-vendor/lib/libmms_hal_vstab.so|d82b269c88fb59255a689091cded76cee2d19df5
-vendor/lib/libmms_warper_vstab.so|fb1456ea643c32faeadd75c7d52e57253e044ea3
-system/lib/libHalSuperSensorServer.so:vendor/lib/libHalSuperSensorServer.so|3c106707d3af5b6608acb3c45f1d248b47a4964c
-system/lib/libSuperSensor.so:vendor/lib/libSuperSensor.so|77dcdf5d6a2ee1e3c325332e907c7be8250bb23b
-system/lib/libSuperSensorCPU.so:vendor/lib/libSuperSensorCPU.so|b6f2ce03e6bcb6fba1d6244b2bf2f313e8ba621f
+vendor/lib/libmmcamera_faceproc.so;DISABLE_CHECKELF
+vendor/lib/libmmcamera_faceproc2.so
+vendor/lib/libmorpho_video_refiner2.so
+vendor/lib/libmpbase.so
+vendor/lib/libsatcore.so
+vendor/lib/libsnsapi.so
 
 # CNE - from PNX - PNX_00WW_FIH-user-11-RKQ1.200906.002-00WW_6_21F-release-keys
 system_ext/framework/com.quicinc.cne.api-V1.1-java.jar|88da95df5925ab3c173f951cfe56c95699908359
@@ -412,27 +388,158 @@ vendor/etc/init/vendor.qti.esepowermanager@1.0-service.rc|58a3866ad5a7613d9392c9
 vendor/lib64/hw/vendor.qti.esepowermanager@1.0-impl.so|81cd0527ccb009ed1d644409e5f16465b8a78da1
 vendor/lib64/vendor.qti.esepowermanager@1.0.so|f176bd6f4bb7fd4453479dd04c407a2d0cb41f9f
 
+# Fingerprint
+vendor/lib64/lib_htc_fp_hal_util.so
+vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so
+
 # Fingerprint - FPC
-vendor/bin/hw/android.hardware.biometrics.fpcfingerprint@2.1-service|96fa4fc0b1ff5008e0059845a1f616c2738b4cc9
-vendor/etc/init/android.hardware.biometrics.fpcfingerprint@2.1-service.rc|b051ee876fe2b02616cf851108653e020226030a
-vendor/lib64/com.fingerprints.extension@1.0.so|e5e584053c75fa22cc1a15d00bd9ebac856e98fc
+vendor/firmware/fpc1272_fpctzappfingerprint.b00
+vendor/firmware/fpc1272_fpctzappfingerprint.b01
+vendor/firmware/fpc1272_fpctzappfingerprint.b02
+vendor/firmware/fpc1272_fpctzappfingerprint.b03
+vendor/firmware/fpc1272_fpctzappfingerprint.b04
+vendor/firmware/fpc1272_fpctzappfingerprint.b05
+vendor/firmware/fpc1272_fpctzappfingerprint.b06
+vendor/firmware/fpc1272_fpctzappfingerprint.b07
+vendor/firmware/fpc1272_fpctzappfingerprint.mdt
+vendor/lib64/hw/fingerprint.fpc.so
 
 # Fingerprint - Goodix
-vendor/bin/hw/android.hardware.biometrics.goodixfingerprint@2.1-service|14fa3f1e613ca243208c5e73b764fda80cb6df4f
-vendor/etc/init/android.hardware.biometrics.goodixfingerprint@2.1-service.rc|991d793bf1dcfef484f2106c9c03c0069107b2ca
+vendor/firmware/gf5288_goodix_fp.b00
+vendor/firmware/gf5288_goodix_fp.b01
+vendor/firmware/gf5288_goodix_fp.b02
+vendor/firmware/gf5288_goodix_fp.b03
+vendor/firmware/gf5288_goodix_fp.b04
+vendor/firmware/gf5288_goodix_fp.b05
+vendor/firmware/gf5288_goodix_fp.b06
+vendor/firmware/gf5288_goodix_fp.b07
+vendor/firmware/gf5288_goodix_fp.mdt
+vendor/lib64/hw/fingerprint.goodix.so
 vendor/lib64/libgf_ca.so
 vendor/lib64/libgf_hal.so
-vendor/lib64/libgoodixfingerprintd_binder.so|37891b2885ed40e2b2afb4d30073fd3357768f6e
-vendor/lib64/libgoodixhwfingerprint.so
-vendor/lib64/vendor.goodix.hardware.fingerprintextension@1.0.so|d2755d9ab458f734367fa7393d15870c647f264f
+vendor/lib64/libgoodixfingerprintd_binder.so
 
-# Fingerprint - Novatek
-vendor/bin/hw/android.hardware.biometrics.nvtfingerprint@2.1-service|1da8caf96cf6e88c778f6ac3fd6ad1a78b2e3040
-vendor/etc/init/android.hardware.biometrics.nvtfingerprint@2.1-service.rc|fea444b380bc5e36839b8e7ad1d1737f5731c875
-vendor/lib64/com.novatek.fingerprint@1.0_vendor.so|235fb1c3acef72e6f3feaabe4bca63afeca3ca81
-vendor/lib64/hw/nvtfingerprint.default.so
-vendor/lib64/libfpr_ca.so
-vendor/lib64/libfpr_library.so
+# Firmware
+vendor/firmware/adsp.b00
+vendor/firmware/adsp.b01
+vendor/firmware/adsp.b02
+vendor/firmware/adsp.b03
+vendor/firmware/adsp.b04
+vendor/firmware/adsp.b05
+vendor/firmware/adsp.b06
+vendor/firmware/adsp.b07
+vendor/firmware/adsp.b08
+vendor/firmware/adsp.b09
+vendor/firmware/adsp.b10
+vendor/firmware/adsp.b11
+vendor/firmware/adsp.b12
+vendor/firmware/adsp.b13
+vendor/firmware/adsp.mdt
+vendor/firmware/adspr.jsn
+vendor/firmware/adspua.jsn
+vendor/firmware/adspver.cfg
+vendor/firmware/alipay.b00
+vendor/firmware/alipay.b01
+vendor/firmware/alipay.b02
+vendor/firmware/alipay.b03
+vendor/firmware/alipay.b04
+vendor/firmware/alipay.b05
+vendor/firmware/alipay.b06
+vendor/firmware/alipay.b07
+vendor/firmware/alipay.mdt
+vendor/firmware/bdwlan.b80
+vendor/firmware/bdwlan.bin
+vendor/firmware/bdwlan_ver_21.bin
+vendor/firmware/buildid.cfg
+vendor/firmware/cmnlib.b00
+vendor/firmware/cmnlib.b01
+vendor/firmware/cmnlib.b02
+vendor/firmware/cmnlib.b03
+vendor/firmware/cmnlib.b04
+vendor/firmware/cmnlib.b05
+vendor/firmware/cmnlib.mdt
+vendor/firmware/cmnlib64.b00
+vendor/firmware/cmnlib64.b01
+vendor/firmware/cmnlib64.b02
+vendor/firmware/cmnlib64.b03
+vendor/firmware/cmnlib64.b04
+vendor/firmware/cmnlib64.b05
+vendor/firmware/cmnlib64.mdt
+vendor/firmware/cpe_9340.b01
+vendor/firmware/cpe_9340.b03
+vendor/firmware/cpe_9340.b05
+vendor/firmware/cpe_9340.b06
+vendor/firmware/cpe_9340.b07
+vendor/firmware/cpe_9340.b09
+vendor/firmware/cpe_9340.b11
+vendor/firmware/cpe_9340.b13
+vendor/firmware/cpe_9340.b15
+vendor/firmware/cpe_9340.b16
+vendor/firmware/cpe_9340.b18
+vendor/firmware/cpe_9340.b20
+vendor/firmware/cpe_9340.mdt
+vendor/firmware/crbtfw21.tlv
+vendor/firmware/crnv21.bin
+vendor/firmware/haventkn.b00
+vendor/firmware/haventkn.b01
+vendor/firmware/haventkn.b02
+vendor/firmware/haventkn.b03
+vendor/firmware/haventkn.b04
+vendor/firmware/haventkn.b05
+vendor/firmware/haventkn.b06
+vendor/firmware/haventkn.b07
+vendor/firmware/haventkn.mdt
+vendor/firmware/hdcp1.b00
+vendor/firmware/hdcp1.b01
+vendor/firmware/hdcp1.b02
+vendor/firmware/hdcp1.b03
+vendor/firmware/hdcp1.b04
+vendor/firmware/hdcp1.b05
+vendor/firmware/hdcp1.b06
+vendor/firmware/hdcp1.b07
+vendor/firmware/hdcp1.mdt
+vendor/firmware/modemuw.jsn
+vendor/firmware/slpi.b00
+vendor/firmware/slpi.b01
+vendor/firmware/slpi.b02
+vendor/firmware/slpi.b03
+vendor/firmware/slpi.b04
+vendor/firmware/slpi.b05
+vendor/firmware/slpi.b06
+vendor/firmware/slpi.b07
+vendor/firmware/slpi.b08
+vendor/firmware/slpi.b09
+vendor/firmware/slpi.b10
+vendor/firmware/slpi.b11
+vendor/firmware/slpi.b12
+vendor/firmware/slpi.b13
+vendor/firmware/slpi.b14
+vendor/firmware/slpi.b15
+vendor/firmware/slpi.b16
+vendor/firmware/slpi.b17
+vendor/firmware/slpi.b18
+vendor/firmware/slpi.b19
+vendor/firmware/slpi.b20
+vendor/firmware/slpi.b21
+vendor/firmware/slpi.cfg
+vendor/firmware/slpi.mdt
+vendor/firmware/venus.b00
+vendor/firmware/venus.b01
+vendor/firmware/venus.b02
+vendor/firmware/venus.b03
+vendor/firmware/venus.b04
+vendor/firmware/venus.mdt
+vendor/firmware/wdspver.cfg
+vendor/firmware/widevine.b00
+vendor/firmware/widevine.b01
+vendor/firmware/widevine.b02
+vendor/firmware/widevine.b03
+vendor/firmware/widevine.b04
+vendor/firmware/widevine.b05
+vendor/firmware/widevine.b06
+vendor/firmware/widevine.b07
+vendor/firmware/widevine.mdt
+vendor/firmware/wlanmdsp.mbn
 
 # FM - from beryllium's MIUI package V12.0.3.0.QEJMIXM global stable
 product/lib64/vendor.qti.hardware.fm@1.0.so:system_ext/lib64/vendor.qti.hardware.fm@1.0.so
@@ -441,7 +548,7 @@ system/lib64/libfm-hci.so:system_ext/lib64/libfm-hci.so
 vendor/lib64/hw/vendor.qti.hardware.fm@1.0-impl.so
 vendor/lib64/vendor.qti.hardware.fm@1.0.so;MODULE_SUFFIX=_vendor
 
-# Gatekeeper  - from beryllium's MIUI package V12.0.3.0.QEJMIXM global stable version
+# Gatekeeper
 vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
 vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
 vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
@@ -539,7 +646,7 @@ vendor/lib64/libpvr.so|ac4805ba7a7c78570a60340d01248d258046e456
 # Graphics (Firmware) - from OnePlus/OnePlus6/OnePlus6:11/RKQ1.201217.002/2109171635:user/release-keys
 vendor/firmware/a630_sqe.fw
 
-# Graphics (Firmware)
+# Graphics (Adreno firmware)
 vendor/firmware/a630_gmu.bin
 vendor/firmware/a630_zap.b00
 vendor/firmware/a630_zap.b01
@@ -624,20 +731,18 @@ vendor/lib64/vendor.qti.imsrtpservice@3.0-service-Impl.so|6302b61d7d1580254c091c
 vendor/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE_SUFFIX=_vendor|25517caf74691b812320b46b477a3f4161cc1bcf
 
 # IPA firmware
-vendor/etc/init/ipa_fws.rc
 vendor/firmware/ipa_fws.b00
 vendor/firmware/ipa_fws.b01
 vendor/firmware/ipa_fws.b02
 vendor/firmware/ipa_fws.b03
 vendor/firmware/ipa_fws.b04
-vendor/firmware/ipa_fws.elf
 vendor/firmware/ipa_fws.mdt
 
 # IRQ balance - from Z01R WW_user_100.10.107.123_20210131
 vendor/bin/msm_irqbalance|54c73b55125b13fa40abf3852bfae31bc217eddc
 vendor/etc/msm_irqbalance.conf|7394fdd30f52142ff99dd03e5ff991000c34a356
 
-# Keymaster - from polaris' MIUI package V12.0.3.0.QDGMIXM global stable
+# Keymaster
 vendor/bin/hw/android.hardware.keymaster@3.0-service-qti
 vendor/etc/init/android.hardware.keymaster@3.0-service-qti.rc
 vendor/lib64/hw/android.hardware.keymaster@3.0-impl-qti.so
@@ -647,26 +752,17 @@ vendor/lib64/libkeymasterutils.so
 
 # Listen
 vendor/lib/hw/sound_trigger.primary.sdm845.so
-
-# Listen - from Z01R WW_user_100.10.107.123_20210131
-vendor/lib/libadpcmdec.so|92bcb045be14c04f852971c7893105be6485459b
-vendor/lib/libcapiv2svacnn.so|14bed0114ab64f704150ff58c47eed31d428ee28
-vendor/lib/libcapiv2vop.so|b645c4077a6e704a5820aebe8ba65ebed0af42ee
-vendor/lib/libgcs-calwrapper.so|4a36f7e7ffceaf2ed50c4b2b170e0fd097c363f6
-vendor/lib/libgcs-ipc.so|327405941e60c359d99eb55569d405dd2f297ea4
-vendor/lib/libgcs-osal.so|e324e12ad5d8d5116699eb87cf7b87a5a3a54133
-vendor/lib/libgcs.so|fe7058d3482d83321b11a1bfef46ab5f82708d54
-vendor/lib/liblistenjni.so|18a34adf428a5ed877cd6404279b56899bfe7745
-vendor/lib/liblistensoundmodel2.so|9186535f52df2f6b11e0258e5d320d080801c94e
-vendor/lib/libmulawdec.so|5895a96dbd18867d13b66a3486b253957ed58920
-vendor/lib/libsmwrapper.so|c7c91f9c5b47e38ac7b1f653f91124a46be61cf0
-
-# Logic volume
-vendor/bin/dm-tool;RECOVERY_AVAILABLE
-vendor/bin/logic_volume;RECOVERY_AVAILABLE
-vendor/etc/logic_volume.conf
-vendor/etc/logic_volume.conf:recovery/root/system/etc/logic_volume.conf
-vendor/etc/init/logic_volume.rc|beafa018e16eb11ded6f78716024bdf82b11022e
+vendor/lib/libadpcmdec.so
+vendor/lib/libcapiv2svacnn.so
+vendor/lib/libcapiv2vop.so
+vendor/lib/libgcs-calwrapper.so
+vendor/lib/libgcs-ipc.so
+vendor/lib/libgcs-osal.so
+vendor/lib/libgcs.so
+vendor/lib/liblistenjni.so
+vendor/lib/liblistensoundmodel2.so
+vendor/lib/libmulawdec.so
+vendor/lib/libsmwrapper.so
 
 # Neural networks - from PNX - PNX_00WW_FIH-user-11-RKQ1.200906.002-00WW_6_21F-release-keys
 vendor/bin/hw/android.hardware.neuralnetworks@1.3-service-qti|2f4c5509649e72b1085c9eabd92a2b0b32090c0e
@@ -773,7 +869,7 @@ vendor/lib64/libnetmgr_rmnet_ext.so|1ae234ea8eab246da3277a4e5f041618efa3a064
 vendor/lib64/libnlnetmgr.so|30774ac606a66da3d0394614664caa166cc3f714
 vendor/lib64/libpdmapper.so|b0429147b78fd080974b1db40a205af32d1476ac
 vendor/lib64/libpdnotifier.so|d83c75a6c3833cd8379e05177a4f14191e15282c
-vendor/lib64/libqcbor.so;MODULE_SUFFIX=_vendor|df6a3f00d7d49e482e0ca2937f5bd708fba32ae6
+vendor/lib64/libqcbor.so|df6a3f00d7d49e482e0ca2937f5bd708fba32ae6
 vendor/lib64/libqcrildatactl.so|b0cdd2916cf2e490440ebdb04c8965b24d210f1a
 vendor/lib64/libqcrilFramework.so|da3c0216ddad60f48b1fc90b31a6d6d1114e95be
 vendor/lib64/libqrtr.so|6f7abe88e19e44f6b933de1cac0c7a3437318f04
@@ -819,102 +915,109 @@ vendor/radio/qcril_database/upgrade/6_version_update_ecc_table.sql|0fdf4b6ccb489
 vendor/radio/qcril_database/upgrade/7_version_update_ecc_table.sql|9a76d5747da2876b87b214579c9d74ae92d218d7
 
 # Sensors
-vendor/bin/sensors.qcom:vendor/bin/sensors.qti|aed471070910e3efc47025d38c98e1fe7068285c
-vendor/etc/sap.conf
+vendor/bin/nanoapp_cmd
+vendor/bin/sensors.qti
+vendor/bin/sscrpcd
 vendor/lib/libsensorslog.so
-vendor/lib/libssc.so|c9d4f44ae24b5d85e37c5629be91b8447aa28805
+vendor/lib/libssc.so
+vendor/lib64/hw/sensors.sdm845.so
+vendor/lib64/libhubconnection.so
 vendor/lib64/libsensorcal.so
 vendor/lib64/libsensorslog.so
-vendor/lib64/libsmartisan_cjson.so
-vendor/lib64/libsns_low_lat_stream_stub.so|6282d41e71b3c8660ef04d7e517ff36d6b9e4b9d
-vendor/lib64/libsnsdiaglog.so|1e09af3435f84f526f7c19c64afd2f97c1ddc4fb
-vendor/lib64/libssc.so|7ed47d51ac3f92e68e34f8ecb69ab476b55f1b85
-vendor/lib64/libssc_default_listener.so|3acd74b468b4d7dc7d11c4d2a608e0c9ecbef7f3
-vendor/lib64/sensors.elliptic.so|d24e9764e1a4fc34208528cea3ad6ce8cb8ce93e
-vendor/lib64/sensors.ssc.so|7bc6596ac03f8e8fd16018726701f651d85e5ea9
+vendor/lib64/libsns_device_mode_stub.so
+vendor/lib64/libsns_fastRPC_util.so
+vendor/lib64/libsns_low_lat_stream_stub.so
+vendor/lib64/libsnsapi.so
+vendor/lib64/libsnsdiaglog.so
+vendor/lib64/libssc.so
+vendor/lib64/libssc_default_listener.so
 
 # Sensors configs
-system/etc/elliptic_sensor.xml:vendor/etc/elliptic_sensor.xml
-vendor/etc/sensors/config/8909w_bmi160_0.json
-vendor/etc/sensors/config/sdm670_cm3526_0.json
-vendor/etc/sensors/config/sdm670_bmp285_0.json
-vendor/etc/sensors/config/sdm670_qrd_ak991x_0.json
-vendor/etc/sensors/config/sdm670_ak991x_0.json
-vendor/etc/sensors/config/sns_rotv.json
-vendor/etc/sensors/config/sns_rmd.json
-vendor/etc/sensors/config/8909w_pah_8011_0_platform.json
-vendor/etc/sensors/config/sns_facing.json
-vendor/etc/sensors/config/8909w_pah_8011_0_touch.json
+vendor/etc/sensors/config/ak991x_dri_0.json
+vendor/etc/sensors/config/bma2x2_0.json
+vendor/etc/sensors/config/bme680_0.json
+vendor/etc/sensors/config/bmg160_0.json
+vendor/etc/sensors/config/bmi160_0.json
+vendor/etc/sensors/config/bmm150_0.json
+vendor/etc/sensors/config/bmp285_0.json
+vendor/etc/sensors/config/bu52053nvx_0.json
+vendor/etc/sensors/config/cm3526_0.json
+vendor/etc/sensors/config/default_sensors.json
+vendor/etc/sensors/config/dps368_0.json
+vendor/etc/sensors/config/lsm6ds3_0.json
+vendor/etc/sensors/config/lsm6dsm_0.json
+vendor/etc/sensors/config/lsm6dsm_0_16g.json
+vendor/etc/sensors/config/lsm6dsm_0_8g.json
+vendor/etc/sensors/config/lsm6dso_0.json
+vendor/etc/sensors/config/lsm6dso_0_16g.json
+vendor/etc/sensors/config/lsm6dso_0_8g.json
+vendor/etc/sensors/config/ltr308_0_on_change.json
+vendor/etc/sensors/config/pah_8011_0_platform.ppg_enable_ex_1.json
+vendor/etc/sensors/config/pah_8011_0_platform.ppg_enable_ex_2.json
+vendor/etc/sensors/config/rpr0521rs_0.json
+vendor/etc/sensors/config/sdm845_2p5K_tmx4903.json
+vendor/etc/sensors/config/sdm845_4K_tmx4903.json
+vendor/etc/sensors/config/sdm845_ak991x_0.json
+vendor/etc/sensors/config/sdm845_bma2x2_0.json
+vendor/etc/sensors/config/sdm845_bme680_0.json
+vendor/etc/sensors/config/sdm845_bmg160_0.json
+vendor/etc/sensors/config/sdm845_bmm150_0.json
+vendor/etc/sensors/config/sdm845_bmp285_0.json
+vendor/etc/sensors/config/sdm845_bu52053nvx_0.json
+vendor/etc/sensors/config/sdm845_cm3526_0.json
+vendor/etc/sensors/config/sdm845_irq.json
+vendor/etc/sensors/config/sdm845_lsm6dsm_0.json
+vendor/etc/sensors/config/sdm845_lsm6dso_0.json
+vendor/etc/sensors/config/sdm845_power_0.json
+vendor/etc/sensors/config/sdm845_qrd_power_0.json
+vendor/etc/sensors/config/sdm845_qvr_ak991x_0.json
+vendor/etc/sensors/config/sdm845_shtw2_0.json
+vendor/etc/sensors/config/sdm845_svr_bma2x2_0.json
+vendor/etc/sensors/config/sdm845_svr_bmg160_0.json
+vendor/etc/sensors/config/sdm845_svr_rpr0521rs_0.json
+vendor/etc/sensors/config/sdm845_tmd2725.json
+vendor/etc/sensors/config/sdm845_tmx4903.json
+vendor/etc/sensors/config/shtw2_0.json
+vendor/etc/sensors/config/sns_amd.json
+vendor/etc/sensors/config/sns_amd_sw_disabled.json
+vendor/etc/sensors/config/sns_amd_sw_enabled.json
+vendor/etc/sensors/config/sns_aont.json
+vendor/etc/sensors/config/sns_basic_gestures.json
+vendor/etc/sensors/config/sns_bring_to_ear.json
+vendor/etc/sensors/config/sns_ccd.json
+vendor/etc/sensors/config/sns_cm.json
+vendor/etc/sensors/config/sns_dae.json
+vendor/etc/sensors/config/sns_device_orient.json
 vendor/etc/sensors/config/sns_diag_filter.json
 vendor/etc/sensors/config/sns_distance_bound.json
-vendor/etc/sensors/config/sdm845_mmc5603nj_0.json
-vendor/etc/sensors/config/msm8996_shtw2_0.json
-vendor/etc/sensors/config/sdm845_2p5K_tmx4903.json
-vendor/etc/sensors/config/bme680_0.json
-vendor/etc/sensors/config/msm8996_lsm6dsm_0.json
-vendor/etc/sensors/config/sdm845_4K_tmx4903.json
-vendor/etc/sensors/config/sns_basic_gestures.json
-vendor/etc/sensors/config/msm8996_cm3526_0.json
-vendor/etc/sensors/config/msm8996_bmp285_0.json
-vendor/etc/sensors/config/tmx4903.json
-vendor/etc/sensors/config/sdm845_bme680_0.json
-vendor/etc/sensors/config/8909w_ltr308_0.json
-vendor/etc/sensors/config/sns_tilt_to_wake.json
-vendor/etc/sensors/config/sdm670_shtw2_0.json
-vendor/etc/sensors/config/qcs605_bmi160_0.json
-vendor/etc/sensors/config/sns_amd.json
-vendor/etc/sensors/config/sns_cm.json
-vendor/etc/sensors/config/sdm845_tmx4903.json
-vendor/etc/sensors/config/msm8996_lsm6ds3_0.json
-vendor/etc/sensors/config/sdm845_power_0.json
-vendor/etc/sensors/config/sns_tilt.json
-vendor/etc/sensors/config/sns_multishake.json
-vendor/etc/sensors/config/sns_bring_to_ear.json
-vendor/etc/sensors/config/8909w_bmp285_0.json
-vendor/etc/sensors/config/8909w_ak991x_0.json
-vendor/etc/sensors/config/sdm670_4K_tmx4903.json
-vendor/etc/sensors/config/msm8996_ak9911x_0.json
-vendor/etc/sensors/config/sdm670_2p5K_tmx4903.json
-vendor/etc/sensors/config/sns_fmv.json
-vendor/etc/sensors/config/msm8996_tmx4903.json
-vendor/etc/sensors/config/8909w_pah_8011_0_ppg.json
-vendor/etc/sensors/config/smartisan_housing_color.json
-vendor/etc/sensors/config/msm8996_power_0.json
-vendor/etc/sensors/config/sns_oem1.json
-vendor/etc/sensors/config/sns_gyro_cal.json
-vendor/etc/sensors/config/sdm845_bu52272nuz_0.json
-vendor/etc/sensors/config/sdm845_icm206xx_0.json
-vendor/etc/sensors/config/sdm845_bmp285_0.json
-vendor/etc/sensors/config/sdm845_cm3526_0.json
-vendor/etc/sensors/config/sdm670_lsm6dso_0.json
-vendor/etc/sensors/config/bmi160_0.json
-vendor/etc/sensors/config/sdm845_ak991x_0.json
-vendor/etc/sensors/config/icm206xx_0.json
-vendor/etc/sensors/config/sdm845_bmi160_0.json
-vendor/etc/sensors/config/sdm845_tsl258x.json
-vendor/etc/sensors/config/cm3526_0.json
-vendor/etc/sensors/config/ak991x_dri_0.json
-vendor/etc/sensors/config/bmp285_0.json
 vendor/etc/sensors/config/sns_dpc.json
-vendor/etc/sensors/config/sdm845_shtw2_0.json
-vendor/etc/sensors/config/bu52272nuz_0.json
-vendor/etc/sensors/config/sns_mag_cal.json
-vendor/etc/sensors/config/sns_device_orient.json
-vendor/etc/sensors/config/mmc5603nj_0.json
-vendor/etc/sensors/config/sdm670_qrd_lsm6dso_0.json
-vendor/etc/sensors/config/sns_smd.json
-vendor/etc/sensors/config/config_list.txt
-vendor/etc/sensors/config/shtw2_0.json
-vendor/etc/sensors/config/ltr308_0_on_change.json
-vendor/etc/sensors/config/tsl258x.json
+vendor/etc/sensors/config/sns_facing.json
+vendor/etc/sensors/config/sns_fmv.json
 vendor/etc/sensors/config/sns_geomag_rv.json
+vendor/etc/sensors/config/sns_gyro_cal.json
+vendor/etc/sensors/config/sns_heart_rate.json
+vendor/etc/sensors/config/sns_mag_cal.json
+vendor/etc/sensors/config/sns_multishake.json
 vendor/etc/sensors/config/sns_pedometer.json
-vendor/etc/sensors/config/sdm670_tmx4903.json
-vendor/etc/sensors/config/sdm670_power_0.json
-vendor/etc/sensors/hals.conf
+vendor/etc/sensors/config/sns_rmd.json
+vendor/etc/sensors/config/sns_rotv.json
+vendor/etc/sensors/config/sns_smd.json
+vendor/etc/sensors/config/sns_tilt.json
+vendor/etc/sensors/config/sns_tilt_sw_disabled.json
+vendor/etc/sensors/config/sns_tilt_sw_enabled.json
+vendor/etc/sensors/config/sns_tilt_to_wake.json
+vendor/etc/sensors/config/sns_wrist_pedo.json
+vendor/etc/sensors/config/tmd2725.json
+vendor/etc/sensors/config/tmx4903.json
+vendor/etc/sensors/sns_reg_config
+
+# Sensors firmware
+vendor/firmware/nanohub.bl2.bin
+vendor/firmware/nanohub.full.bin
+vendor/firmware/napp_list.cfg
 
 # QDCM
-vendor/etc/qdcm_calib_data_td4362_1080p_cmd_mode_dsi_panel.xml
+vendor/etc/qdcm_calib_data_WQHD_JDI_TD4353_5.99_command_mode_panel.xml
 
 # Snapdragon Computer Vision Engine - from Z01R WW_user_100.10.107.123_20210131
 vendor/etc/scve/facereco/gModel.dat|447e5e3fefe8bcf36db0f7a8595c63fb326879ba
@@ -953,11 +1056,10 @@ vendor/lib64/vendor.qti.hardware.soter@1.0.so|d51585cec19572794efd0e7d58866d0478
 
 # Thermal engine
 vendor/bin/thermal-engine
-vendor/lib64/libthermalclient.so
 vendor/lib/libthermalclient.so
+vendor/lib64/libthermalclient.so
 
 # Thermal configs
-vendor/etc/thermal-engine-845.conf
 vendor/etc/thermal-engine.conf
 
 # Time services - from Z01R WW_user_100.10.107.123_20210131
@@ -968,7 +1070,22 @@ vendor/lib64/libtime_genoff.so|d989a9953b44a4682fbcb8a01cdc1e69bdbb97f5
 vendor/lib/libtime_genoff.so|5030aee0c580b15a31a0201f01b1aa4d2a684c7e
 
 # Touchscreen firmware (Synaptics)
-vendor/firmware/firmware.img
+vendor/firmware/synaptics_d1.img
+vendor/firmware/synaptics_j1.img
+
+# Edge Sense firmware
+vendor/firmware/snt8100fsr.flash
+vendor/firmware/snt8100fsr.img
+vendor/firmware/snt8100fsr.update
+vendor/firmware/snt8100fsr_concave.flash
+vendor/firmware/snt8100fsr_concave.update
+vendor/firmware/snt8100fsr_convex.flash
+vendor/firmware/snt8100fsr_convex.update
+vendor/firmware/snt8100fsr_flat.flash
+vendor/firmware/snt8100fsr_flat.update
+vendor/firmware/snt8100fsr_newconvex.flash
+vendor/firmware/snt8100fsr_newconvex.update
+vendor/firmware/snt8100fsr_newconvex2.flash
 
 # Trusted Execution Environment connector - from Z01R WW_user_100.10.107.123_20210131
 vendor/bin/hw/vendor.qti.hardware.qteeconnector@1.0-service|2a9f02e8b042a726357c8875804d217b1e6547d7
@@ -993,7 +1110,7 @@ vendor/lib64/libtrustedapploader.so|fbd6f6db5b91357a5cc6d621d3ce48ba27ec3f75
 vendor/lib64/libwvhidl.so|f32257498c35e1336b48a03463f8c8cea7df7b18
 
 # Vibrator
-vendor/etc/effects/imagis_phe.bin
+vendor/firmware/dw7912.img
 
 # VPP - from PNX - PNX_00WW_FIH-user-11-RKQ1.200906.002-00WW_6_21F-release-keys
 vendor/bin/vppservice|555301b19a86374900159423c88efd7bd9cea2f9

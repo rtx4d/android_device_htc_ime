@@ -1,0 +1,12 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_library_shared {
+    name: "libcamera_client_shim",
+    srcs: ["String16.cpp"],
+    shared_libs: ["libutils"],
+    compile_multilib: "32",
+    vendor: true,
+}

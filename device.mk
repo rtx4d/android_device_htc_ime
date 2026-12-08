@@ -147,6 +147,7 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-service \
     libdng_sdk.vendor \
     libgui_shim \
+    libgui_shim_vendor \
     libui_shim.vendor \
     vendor.qti.hardware.camera.device@1.0.vendor
 
@@ -213,6 +214,7 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint@2.1-service \
     android.hardware.biometrics.fingerprint@2.1.vendor
 
 # GPS
