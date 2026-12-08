@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <device name="Android">
     <item name="none">0</item>
-    <item name="battery.capacity">3600</item>
+    <item name="battery.capacity">3500</item>
     <item name="cpu.idle">6.815</item>
     <item name="cpu.awake">28.85</item>
     <array name="cpu.clusters.cores">
