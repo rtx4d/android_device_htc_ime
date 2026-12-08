@@ -30,6 +30,7 @@ persist.sys.fp.goodix.     u:object_r:vendor_fp_prop:s0
 persist.vendor.sys.fp.     u:object_r:vendor_fp_prop:s0
 ro.hardware.fp             u:object_r:vendor_fp_prop:s0
 vendor.fps_hal.            u:object_r:vendor_fp_prop:s0
+vendor.fingerprint.sensor  u:object_r:vendor_fp_prop:s0
 fpc_kpi                    u:object_r:vendor_fp_prop:s0
 dev.fingerprint.state      u:object_r:vendor_fp_prop:s0
 
