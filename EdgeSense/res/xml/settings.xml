@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+    Copyright (C) 2020 The Proton AOSP Project
+    Copyright (C) 2026 The LineageOS Project
+
+    SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="@string/pref_key_enabled"
+        android:title="@string/setting_enabled_title"
+        android:defaultValue="@bool/default_enabled" />
+
+    <ListPreference
+        android:key="@string/pref_key_short_action"
+        android:title="@string/setting_short_action_title"
+        android:entries="@array/action_names"
+        android:entryValues="@array/action_values"
+        android:defaultValue="@string/default_short_action"
+        android:dependency="@string/pref_key_enabled" />
+
+    <ListPreference
+        android:key="@string/pref_key_long_action"
+        android:title="@string/setting_long_action_title"
+        android:entries="@array/action_names"
+        android:entryValues="@array/action_values"
+        android:defaultValue="@string/default_long_action"
+        android:dependency="@string/pref_key_enabled" />
+
+    <com.android.settings.widget.LabeledSeekBarPreference
+        android:key="@string/pref_key_sensitivity"
+        android:title="@string/setting_sensitivity_title"
+        app:textStart="@string/setting_sensitivity_light"
+        app:textEnd="@string/setting_sensitivity_firm"
+        android:min="0"
+        android:max="9"
+        app:seekBarIncrement="1"
+        app:tickMark="@android:color/transparent"
+        android:selectable="true"
+        android:defaultValue="@integer/default_sensitivity"
+        android:dependency="@string/pref_key_enabled" />
+
+    <Preference
+        android:key="@string/pref_key_calibrate"
+        android:title="@string/setting_calibrate_title"
+        android:dependency="@string/pref_key_enabled">
+        <intent
+            android:targetPackage="org.lineageos.edgesense"
+            android:targetClass="org.lineageos.edgesense.settings.CalibrationActivity" />
+    </Preference>
+
+    <SwitchPreferenceCompat
+        android:key="@string/pref_key_vibration"
+        android:title="@string/setting_vibration_title"
+        android:summary="@string/setting_vibration_summary"
+        android:defaultValue="@bool/default_vibration"
+        android:dependency="@string/pref_key_enabled" />
+
+    <SwitchPreferenceCompat
+        android:key="@string/pref_key_allow_screen_off"
+        android:title="@string/setting_screen_off_title"
+        android:summary="@string/setting_screen_off_summary"
+        android:defaultValue="@bool/default_allow_screen_off"
+        android:dependency="@string/pref_key_enabled" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="@string/pref_key_footer"
+        android:title="@string/setting_enabled_summary"
+        android:selectable="false" />
+
+</PreferenceScreen>

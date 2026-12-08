@@ -50,6 +50,10 @@ on post-fs-data
     mkdir /data/vendor/sensor 0770 root system
 
 on boot
+    # Edge Sense
+    chown system system /sys/devices/virtual/htc_sensorhub/sensor_hub/edge_thd
+    chmod 0664 /sys/devices/virtual/htc_sensorhub/sensor_hub/edge_thd
+
     # Laser
     chown camera camera /sys/devices/virtual/htc_laser/laser/enable_ps_sensor
 

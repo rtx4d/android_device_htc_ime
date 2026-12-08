@@ -213,6 +213,10 @@ PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey \
     libcrypto_shim.vendor
 
+# Edge Sense
+PRODUCT_PACKAGES += \
+    EdgeSense
+
 # fastbootd
 PRODUCT_PACKAGES += \
     fastbootd

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2026 The LineageOS Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Edge Sense</string>
+    <string name="settings_entry_title">Edge Sense</string>
+    <string name="settings_entry_summary_on">Вкл. / <xliff:g id="action" example="Open camera">%1$s</xliff:g></string>
+    <string name="settings_entry_summary_off">Выкл.</string>
+    <string name="settings_search_keywords">Edge Sense, сжатие, сжать, край, жест, камера, ассистент</string>
+    <string name="setting_enabled_title">Использовать Edge Sense</string>
+    <string name="setting_enabled_summary">Сожмите нижнюю часть телефона по бокам, чтобы выполнить действие. Быстро сожмите и отпустите для короткого сжатия или сожмите и удерживайте для длинного.</string>
+    <string name="setting_short_action_title">Короткое сжатие</string>
+    <string name="setting_long_action_title">Сжатие с удержанием</string>
+    <string name="setting_sensitivity_title">Сила сжатия</string>
+    <string name="setting_sensitivity_light">Слабое</string>
+    <string name="setting_sensitivity_firm">Сильное</string>
+    <string name="setting_calibrate_title">Калибровка силы сжатия</string>
+    <string name="calibration_instructions">Держите телефон как обычно и сжимайте его боковые грани так, как хотите вызывать жест. Сожмите не менее <xliff:g id="count">%1$d</xliff:g> раз.</string>
+    <string name="calibration_progress">Сжатий: <xliff:g id="count">%1$d</xliff:g></string>
+    <string name="calibration_reset">Начать заново</string>
+    <string name="calibration_save">Сохранить</string>
+    <string name="setting_vibration_title">Вибрация</string>
+    <string name="setting_vibration_summary">Вибрировать при распознавании сжатия</string>
+    <string name="setting_screen_off_title">При выключенном экране</string>
+    <string name="setting_screen_off_summary">Возможны случайные срабатывания</string>
+    <string name="setting_screen_off_blocked_summary">Недоступно для выбранных действий</string>
+    <string name="action_none_name">Нет</string>
+    <string name="action_screenshot_name">Сделать скриншот</string>
+    <string name="action_assistant_name">Открыть ассистента</string>
+    <string name="action_camera_name">Открыть камеру</string>
+    <string name="action_power_menu_name">Открыть меню питания</string>
+    <string name="action_mute_name">Отключить звук звонков и уведомлений</string>
+    <string name="action_flashlight_name">Включить/выключить фонарик</string>
+    <string name="action_screen_name">Включить/выключить экран</string>
+    <string name="action_media_name">Воспроизведение/пауза</string>
+    <string name="action_notifications_name">Открыть уведомления</string>
+</resources>
