@@ -91,7 +91,6 @@ on early-boot
     setrlimit 8 67108864 67108864
     # Allow subsystem (modem etc) debugging
     write /sys/kernel/boot_adsp/boot 1
-    write /sys/kernel/boot_cdsp/boot 1
     write /sys/devices/virtual/npu/msm_npu/boot 1
     write /sys/kernel/boot_slpi/boot 1
     write /sys/devices/virtual/cvp/cvp/boot 1
@@ -454,6 +453,11 @@ on property:sys.boot_completed=1
 on property:persist.debug.trace=1
     mkdir /data/core 0777 root root
     write /proc/sys/kernel/core_pattern "/data/core/%E.%p.%e"
+
+service vendor.adsprpcd /vendor/bin/adsprpcd
+    class main
+    user media
+    group media
 
 service vendor.qrtr-ns /vendor/bin/qrtr-ns -f
     class core

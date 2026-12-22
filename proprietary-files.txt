@@ -33,13 +33,12 @@ vendor/etc/acdbdata/QRD/QRD_Speaker_cal.acdb
 vendor/etc/acdbdata/QRD/QRD_workspaceFile.qwsp
 vendor/lib/libacdbloader.so
 
-# ADSP - from SHIFT6MQ.SOS.3.3.G.20210726-RELEASE
-vendor/bin/adsprpcd|7fb46c11d19f795e0af2f36764d000adccfcdf94
-vendor/etc/init/vendor.qti.adsprpc-guestos-service.rc|5de36026ce241c83c69bb0d149bf271e19c114c9
-vendor/lib/libadsp_default_listener.so|fa20b98900255989e85f42b8187f868f55ac75a2
-vendor/lib/libadsprpc.so|a3c874f3b6a019d9989c7a738342e5ae759e82cf
-vendor/lib64/libadsp_default_listener.so|f5bad0f70a6948f915aa8daf393980881af6a4c2
-vendor/lib64/libadsprpc.so|87f3fd81dbb5dc5c2c55f2ad210380589d76730b
+# ADSP
+vendor/bin/adsprpcd
+vendor/lib/libadsp_default_listener.so
+vendor/lib/libadsprpc.so
+vendor/lib64/libadsp_default_listener.so
+vendor/lib64/libadsprpc.so
 
 # ADSP modules
 vendor/lib/rfsa/adsp/capi_v2_aptX_Classic.so
@@ -106,7 +105,6 @@ vendor/lib/btaudio_offload_if.so
 vendor/lib/libbluetooth_audio_session_qti.so
 
 # CDSP - from SHIFT6MQ.SOS.5.0.G.20240820-RELEASE-OTA
-vendor/bin/cdsprpcd|bf36700de369628c04da2968929e7a8f4edafa28
 vendor/lib/libcdsp_default_listener.so|58fceb94b180477a438ba0ddee4e25dc13c70239
 vendor/lib/libcdsprpc.so|22fe0d97a91e4fc9846f72fe170a5eac1e182fd2
 vendor/lib/libfastcrc.so|cd0ad3e6b1ae18bbc925bc9efd7b9a8b9b5cc879
