@@ -17,4 +17,7 @@ genfscon sysfs /devices/platform/vendor/vendor:extcon_usb1/extcon/extcon3/cable.
 genfscon sysfs /devices/platform/vendor/vendor:extcon_usb1/extcon/extcon3/cable.1/name                      u:object_r:sysfs_extcon:s0
 genfscon sysfs /module/htc_bdaddress/parameters/bdaddress                u:object_r:sysfs_bt_bdaddr:s0
 
+genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/cancel_force_reset  u:object_r:sysfs_sensor_hub:s0
+genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/double_tap  u:object_r:sysfs_sensor_hub:s0
 genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/edge_thd  u:object_r:sysfs_sensor_hub:s0
+genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/gesture_control  u:object_r:sysfs_sensor_hub:s0

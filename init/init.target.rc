@@ -54,6 +54,12 @@ on boot
     chown system system /sys/devices/virtual/htc_sensorhub/sensor_hub/edge_thd
     chmod 0664 /sys/devices/virtual/htc_sensorhub/sensor_hub/edge_thd
 
+    # Screen-off gestures
+    chown system system /sys/devices/virtual/htc_sensorhub/sensor_hub/double_tap
+    chmod 0664 /sys/devices/virtual/htc_sensorhub/sensor_hub/double_tap
+    chown system system /sys/devices/virtual/htc_sensorhub/sensor_hub/gesture_control
+    chmod 0664 /sys/devices/virtual/htc_sensorhub/sensor_hub/gesture_control
+
     # Laser
     chown camera camera /sys/devices/virtual/htc_laser/laser/enable_ps_sensor
 
@@ -78,3 +84,6 @@ service vendor.hvdcp_opti /vendor/bin/hvdcp_opti
     class main
     user root
     group system wakelock
+
+on property:sys.boot_completed=1
+    write /sys/devices/virtual/htc_sensorhub/sensor_hub/cancel_force_reset 2
