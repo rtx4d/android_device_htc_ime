@@ -82,6 +82,13 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib/libcamera_client.so': blob_fixup()
         .add_needed('libgui_shim_vendor.so')
         .add_needed('libcamera_client_shim.so'),
+    'vendor/etc/qdcm_calib_data_WQHD_JDI_TD4353_5.99_command_mode_panel.xml': blob_fixup()
+        .regex_replace('NumModes="2"', 'NumModes="4"')
+        .regex_replace('    </Disp_Modes>', '''        <Mode ModeID="2" DisplayID="0" IsDefaultMode="0" IsAppMode="0" Name="hal_srgb" NumOfFeatures="0" WhitePoint="0" EValue="255" BValue="100" RValue="100" DynamicRange="sdr" ColorGamut="srgb" PictureQuality="standard">
+        </Mode>
+        <Mode ModeID="3" DisplayID="0" IsDefaultMode="0" IsAppMode="0" Name="hal_dci_p3" NumOfFeatures="0" WhitePoint="0" EValue="255" BValue="100" RValue="100" DynamicRange="sdr" ColorGamut="dcip3" PictureQuality="standard">
+        </Mode>
+    </Disp_Modes>'''),
     'vendor/lib64/vendor.qti.hardware.fingerprint@1.0.so': blob_fixup()
         .replace_needed('libhidlbase.so', 'libhidlbase-v32.so'),
     'vendor/lib64/libgoodixfingerprintd_binder.so': blob_fixup()
