@@ -14,6 +14,9 @@ namespace {
 
 static constexpr int DEFAULT_MAX_BRIGHTNESS = 255;
 
+static constexpr uint32_t kModeSteady = 1;
+static constexpr uint32_t kModeBlink = 2;
+
 static uint32_t rgbToBrightness(const HwLightState& state) {
     uint32_t color = state.color & 0x00ffffff;
     return ((77 * ((color >> 16) & 0xff)) + (150 * ((color >> 8) & 0xff)) +
@@ -31,14 +34,8 @@ namespace android {
 namespace hardware {
 namespace light {
 
-Lights::Lights(std::pair<std::ofstream, uint32_t>&& lcd_backlight,
-               std::ofstream&& red_led, std::ofstream&& green_led,
-               std::ofstream&& red_blink, std::ofstream&& green_blink)
-    : mLcdBacklight(std::move(lcd_backlight)),
-      mRedLed(std::move(red_led)),
-      mGreenLed(std::move(green_led)),
-      mRedBlink(std::move(red_blink)),
-      mGreenBlink(std::move(green_blink)) {
+Lights::Lights(std::pair<std::ofstream, uint32_t>&& lcd_backlight, std::ofstream&& mode_rgb)
+    : mLcdBacklight(std::move(lcd_backlight)), mModeRgb(std::move(mode_rgb)) {
     auto attnFn(std::bind(&Lights::setAttentionLight, this, std::placeholders::_1));
     auto backlightFn(std::bind(&Lights::setLcdBacklight, this, std::placeholders::_1));
     auto batteryFn(std::bind(&Lights::setBatteryLight, this, std::placeholders::_1));
@@ -115,73 +112,24 @@ void Lights::setSpeakerBatteryLightLocked() {
         setSpeakerLightLocked(mBatteryState);
     } else {
         // Lights off
-        mRedLed << 0 << std::endl;
-        mGreenLed << 0 << std::endl;
-        mRedBlink << 0 << std::endl;
-        mGreenBlink << 0 << std::endl;
+        mModeRgb << "0" << std::endl;
     }
 }
 
 void Lights::setSpeakerLightLocked(const HwLightState& state) {
-    int red, green, blink;
-    int onMs, offMs;
-    int totalMs, pwm, fake_pwm;
+    uint32_t red = (state.color >> 16) & 0xff;
+    uint32_t green = (state.color >> 8) & 0xff;
+    uint32_t mode = kModeSteady;
 
-    // Retrieve each of the RGB colors
-    red = (state.color >> 16) & 0xff;
-    green = (state.color >> 8) & 0xff;
-
-    switch (state.flashMode) {
-        case FlashMode::TIMED:
-            onMs = state.flashOnMs;
-            offMs = state.flashOffMs;
-            break;
-        case FlashMode::NONE:
-        default:
-            onMs = 0;
-            offMs = 0;
-            break;
+    if (state.flashMode == FlashMode::TIMED && state.flashOnMs > 0 && state.flashOffMs > 0) {
+        mode = kModeBlink;
     }
-    blink = onMs > 0 && offMs > 0;
 
-    // Disable all blinking to start
-    mRedBlink << 0 << std::endl;
-    mGreenBlink << 0 << std::endl;
+    if (!red && !green) {
+        green = state.color & 0xff;
+    }
 
-    if (blink) {
-        totalMs = onMs + offMs;
-
-        // pwm specifies the ratio of ON versus OFF
-        // pwm = 0 -> always off
-        // pwm = 255 -> always on
-		fake_pwm = (onMs * 255) / totalMs;
-
-        // the low 4 bits are ignored, so round up if necessary
-        if (fake_pwm > 0 && fake_pwm < 16)
-            fake_pwm = 16;
-
-        pwm = offMs * 1000;
-
-		if (red) {
-            mRedLed << fake_pwm << std::endl;
-            mRedBlink << pwm << std::endl;
-		} else if (green) {
-            mGreenLed << fake_pwm << std::endl;
-            mGreenBlink << pwm << std::endl;
-		}
-
-    } else {
-        mRedBlink << 100 << std::endl;
-        mGreenBlink << 100 << std::endl;
-
-        if (!red || (red && green)) {
-            mRedLed << red << std::endl;
-            mGreenLed << green << std::endl;
-        } else {
-            mGreenLed << green << std::endl;
-            mRedLed << red << std::endl;
-        }
-	}
+    mModeRgb << std::hex << (mode << 24 | red << 16 | green << 8) << std::dec << std::endl;
 }
 
 }  // namespace light

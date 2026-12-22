@@ -16,10 +16,7 @@ using aidl::android::hardware::light::Lights;
 
 const static std::string kLcdBacklightPath = "/sys/class/backlight/panel0-backlight/brightness";
 const static std::string kLcdMaxBacklightPath = "/sys/class/backlight/panel0-backlight/max_brightness";
-const static std::string kRedLedPath = "/sys/class/leds/red/brightness";
-const static std::string kGreenLedPath = "/sys/class/leds/green/brightness";
-const static std::string kRedBlinkPath = "/sys/class/leds/red/pwm_us";
-const static std::string kGreenBlinkPath = "/sys/class/leds/green/pwm_us";
+const static std::string kModeRgbPath = "/sys/class/leds/indicator/ModeRGB";
 
 int main() {
     uint32_t lcdMaxBrightness = 255;
@@ -40,30 +37,9 @@ int main() {
         lcdMaxBacklight >> lcdMaxBrightness;
     }
 
-    std::ofstream redLed(kRedLedPath);
-    if (!redLed) {
-        LOG(ERROR) << "Failed to open " << kRedLedPath << ", error=" << errno
-                   << " (" << strerror(errno) << ")";
-        return -errno;
-    }
-
-    std::ofstream greenLed(kGreenLedPath);
-    if (!greenLed) {
-        LOG(ERROR) << "Failed to open " << kGreenLedPath << ", error=" << errno
-                   << " (" << strerror(errno) << ")";
-        return -errno;
-    }
-
-    std::ofstream redBlink(kRedBlinkPath);
-    if (!redBlink) {
-        LOG(ERROR) << "Failed to open " << kRedBlinkPath << ", error=" << errno
-                   << " (" << strerror(errno) << ")";
-        return -errno;
-    }
-
-    std::ofstream greenBlink(kGreenBlinkPath);
-    if (!greenBlink) {
-        LOG(ERROR) << "Failed to open " << kGreenBlinkPath << ", error=" << errno
+    std::ofstream modeRgb(kModeRgbPath);
+    if (!modeRgb) {
+        LOG(ERROR) << "Failed to open " << kModeRgbPath << ", error=" << errno
                    << " (" << strerror(errno) << ")";
         return -errno;
     }
@@ -71,8 +47,7 @@ int main() {
     ABinderProcess_setThreadPoolMaxThreadCount(0);
     std::shared_ptr<Lights> lights = ndk::SharedRefBase::make<Lights>(
             std::make_pair(std::move(lcdBacklight), lcdMaxBrightness),
-            std::move(redLed), std::move(greenLed),
-            std::move(redBlink), std::move(greenBlink));
+            std::move(modeRgb));
 
     const std::string instance = std::string() + Lights::descriptor + "/default";
     binder_status_t status = AServiceManager_addService(lights->asBinder().get(), instance.c_str());

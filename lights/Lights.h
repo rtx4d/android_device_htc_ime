@@ -23,9 +23,7 @@ namespace light {
 
 class Lights : public BnLights {
   public:
-    Lights(std::pair<std::ofstream, uint32_t>&& lcd_backlight,
-           std::ofstream&& red_led, std::ofstream&& green_led,
-           std::ofstream&& red_blink, std::ofstream&& green_blink);
+    Lights(std::pair<std::ofstream, uint32_t>&& lcd_backlight, std::ofstream&& mode_rgb);
 
     // Methods from ::aidl::android::hardware::light::BnLights follow.
     ndk::ScopedAStatus setLightState(int32_t id, const HwLightState& state) override;
@@ -40,10 +38,7 @@ class Lights : public BnLights {
     void setSpeakerLightLocked(const HwLightState& state);
 
     std::pair<std::ofstream, uint32_t> mLcdBacklight;
-    std::ofstream mRedLed;
-    std::ofstream mGreenLed;
-    std::ofstream mRedBlink;
-    std::ofstream mGreenBlink;
+    std::ofstream mModeRgb;
 
     HwLightState mAttentionState;
     HwLightState mBatteryState;
