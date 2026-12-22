@@ -272,7 +272,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.light-service.lineage
+    android.hardware.light-service.ime
 
 # Lineage Health
 PRODUCT_PACKAGES += \
