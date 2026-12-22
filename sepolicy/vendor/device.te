@@ -1,2 +1,3 @@
 type fingerprint_device, dev_type;
+type htc_acoustic_device, dev_type;
 type sound_device, dev_type;

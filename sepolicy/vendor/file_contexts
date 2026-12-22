@@ -1,3 +1,6 @@
+# Audio devices
+/dev/htc-acoustic                                                                                      u:object_r:htc_acoustic_device:s0
+
 # Data files
 /data/vendor/thermal(/.*)?                                                                             u:object_r:thermal_data_file:s0
 
