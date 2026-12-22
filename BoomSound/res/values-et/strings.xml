@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound sisseehitatud kõlaritele</string>
+    <string name="boomsound_switch_title">Teatrirežiim</string>
+    <string name="boomsound_footer">Teatri- ja muusikarežiim ei ole HDMI, Bluetoothi, Miracasti või Chromecasti kaudu saadaval.</string>
+</resources>

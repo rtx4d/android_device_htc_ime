@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound za ugrađene zvučnike</string>
+    <string name="boomsound_switch_title">Način rada Kino dvorana</string>
+    <string name="boomsound_footer">Način rada Kino dvorana i Glazba nisu raspoloživi putem HDMI, Bluetooth, Miracast ili Chromecast.</string>
+</resources>

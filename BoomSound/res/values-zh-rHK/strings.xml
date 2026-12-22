@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound 內建喇叭音效</string>
+    <string name="boomsound_switch_title">劇院模式</string>
+    <string name="boomsound_footer">劇院模式與音樂模式無法搭配 HDMI、藍牙、Miracast 或 Chromecast 一起使用。</string>
+</resources>

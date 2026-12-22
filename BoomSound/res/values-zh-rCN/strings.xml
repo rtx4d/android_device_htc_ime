@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">专为内置扬声器而设计的 HTC BoomSound</string>
+    <string name="boomsound_switch_title">剧院模式</string>
+    <string name="boomsound_footer">无法通过 HDMI、蓝牙、Miracast 或 Chromecast 使用剧院模式和音乐模式。</string>
+</resources>

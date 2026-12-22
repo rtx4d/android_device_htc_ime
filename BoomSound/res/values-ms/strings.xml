@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound untuk pembesar suara terbina dalam</string>
+    <string name="boomsound_switch_title">Mod Teater</string>
+    <string name="boomsound_footer">Mod Teater dan mod Muzik tidak tersedia menerusi HDMI, Bluetooth, Miracast atau Chromecast.</string>
+</resources>

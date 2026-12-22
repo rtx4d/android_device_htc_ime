@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound a beépített hangszórókhoz</string>
+    <string name="boomsound_switch_title">Színház mód</string>
+    <string name="boomsound_footer">HDMI, Bluetooth, Miracast és Chromecast kapcsolaton nem használható a Színház mód és a Zene mód.</string>
+</resources>

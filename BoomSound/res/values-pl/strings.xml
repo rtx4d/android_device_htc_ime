@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound dla wbudowanych głośników</string>
+    <string name="boomsound_switch_title">Tryb kina domowego</string>
+    <string name="boomsound_footer">Tryb kina domowego i Tryb muzyki nie są dostępne w przypadku trybu HDMI, Bluetooth, Miracast i Chromecast.</string>
+</resources>

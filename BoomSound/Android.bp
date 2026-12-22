@@ -1,0 +1,22 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "BoomSound",
+    srcs: ["src/**/*.kt"],
+    resource_dirs: ["res"],
+    platform_apis: true,
+    system_ext_specific: true,
+    certificate: "platform",
+    privileged: true,
+    static_libs: [
+        "kotlin-stdlib",
+        "androidx.preference_preference",
+        "SettingsLib",
+    ],
+    defaults: [
+        "SettingsLibDefaults",
+    ],
+}

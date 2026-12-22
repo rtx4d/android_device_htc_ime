@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound per altoparlanti integrati</string>
+    <string name="boomsound_switch_title">Modalità Teatro</string>
+    <string name="boomsound_footer">Modalità Teatro e Modalità Musica non disponibili tramite HDMI, Bluetooth, Miracast o Chromecast.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound iebūvētajiem skaļruņiem</string>
+    <string name="boomsound_switch_title">Teātra režīms</string>
+    <string name="boomsound_footer">Teātra režīms un Mūzikas režīms nav pieejami ar programmām HDMI, Bluetooth, Miracast un Chromecast.</string>
+</resources>

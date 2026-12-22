@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">တစ်ပါတည်းပါဝင်သည့် စပီကာများအတွက် HTC BoomSound</string>
+    <string name="boomsound_switch_title">သီရေတာမုဒ်</string>
+    <string name="boomsound_footer">သီရေတာမုဒ်နှင့် သီချင်းမုဒ်ကို HDMI ၊ ဘလူးတု ၊ Miracast သို့မဟုတ် Chromecast တွင် မရနိုင်ပါ။</string>
+</resources>

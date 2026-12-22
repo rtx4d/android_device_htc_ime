@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound til indbyggede højttalere</string>
+    <string name="boomsound_switch_title">Biograffunktion</string>
+    <string name="boomsound_footer">Biograffunktion og Musikfunktion er ikke tilgængelige over HDMI, Bluetooth, Miracast eller Chromecast.</string>
+</resources>

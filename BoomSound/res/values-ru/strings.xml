@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound для встроенных динамиков</string>
+    <string name="boomsound_switch_title">Режим «В театре»</string>
+    <string name="boomsound_footer">Режимы «В театре» и «Музыка» при подключении через HDMI, Bluetooth, Miracast и Chromecast недоступны.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound for innebygde høyttalere</string>
+    <string name="boomsound_switch_title">Teatermodus</string>
+    <string name="boomsound_footer">Teatermodus og musikkmodus er ikke tilgjengelige over HDMI, Bluetooth, Miracast eller Chromecast.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">Кірістірілген үндеткіштер үшін арналған HTC BoomSound</string>
+    <string name="boomsound_switch_title">Театр режимі</string>
+    <string name="boomsound_footer">Театр режимі және музыка режимі HDMI, Bluetooth, Miracast немесе Chromecast бойынша қолжетімсіз.</string>
+</resources>

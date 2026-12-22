@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound cho loa trong</string>
+    <string name="boomsound_switch_title">Chế độ rạp hát</string>
+    <string name="boomsound_footer">Chế độ rạp hát, chế độ nhạc không có qua HDMI, Bluetooth, Miracast hoặc Chromecast.</string>
+</resources>

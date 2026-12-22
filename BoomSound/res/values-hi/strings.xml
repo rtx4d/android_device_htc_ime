@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">अंतर्निर्मित स्पीकरों के लिए HTC BoomSound</string>
+    <string name="boomsound_switch_title">थियेटर मोड</string>
+    <string name="boomsound_footer">थियेटर मोड और संगीत मोड HDMI, ब्लुटूथ, Miracast या Chromecast के माध्यम से उपलब्ध नहीं हैं।</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_title" translatable="false">BoomSound</string>
+    <string name="boomsound_summary">HTC BoomSound for built-in speakers</string>
+    <string name="boomsound_switch_title">Theater mode</string>
+    <string name="boomsound_footer">Theater mode and Music mode are not available over HDMI, Bluetooth, Miracast or Chromecast.</string>
+</resources>

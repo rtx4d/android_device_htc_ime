@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound برای بلندگوهای داخلی</string>
+    <string name="boomsound_switch_title">حالت تئاتر</string>
+    <string name="boomsound_footer">حالت تئاتر و موسیقی در HDMI، بلوتوث ،Miracast یا Chromecast قابل استفاده نیست.</string>
+</resources>

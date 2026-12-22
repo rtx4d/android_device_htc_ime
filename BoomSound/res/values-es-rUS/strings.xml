@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound para altavoces integrados</string>
+    <string name="boomsound_switch_title">Modo Cine</string>
+    <string name="boomsound_footer">El modo Cine y el modo Música no están disponibles a través de HDMI, Bluetooth, Miracast o Chromecast.</string>
+</resources>

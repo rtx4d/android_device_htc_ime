@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound ներկառուցված բարձրախոսների համար</string>
+    <string name="boomsound_switch_title">Թատրոնի ռեժիմ</string>
+    <string name="boomsound_footer">Թատրոնի և երաժշտական ռեժիմները հասանելի չեն HDMI, Bluetooth, Miracast կամ Chromecast կապի միջոցով:</string>
+</resources>

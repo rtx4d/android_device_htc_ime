@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">HTC BoomSound για ενσωματωμένα ηχεία</string>
+    <string name="boomsound_switch_title">Λειτουργία κινηματογράφου</string>
+    <string name="boomsound_footer">Οι λειτουργίες κινηματογράφου και μουσικής δεν είναι διαθέσιμες μέσω HDMI, Bluetooth, Miracast ή Chromecast.</string>
+</resources>

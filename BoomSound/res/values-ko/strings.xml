@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+
+  SPDX-FileCopyrightText: The LineageOS Project
+  SPDX-License-Identifier: Apache-2.0
+
+-->
+<resources>
+    <string name="boomsound_summary">내장 스피커를 위한 HTC BoomSound</string>
+    <string name="boomsound_switch_title">극장 모드</string>
+    <string name="boomsound_footer">극장 모드 및 음악 모드는 HDMI, Bluetooth, Miracast 또는 Chromecast에서 이용할 수 없습니다.</string>
+</resources>
