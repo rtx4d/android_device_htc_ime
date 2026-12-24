@@ -99,7 +99,27 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-v29.so')
         .add_needed('libcamx_shim.so')
         .sig_replace('F0 B5 8B B0 22 4F 05 46 23 4A 24 4B 0C 46 80 21',
-                     '70 47 00 BF 22 4F 05 46 23 4A 24 4B 0C 46 80 21'),
+                     '70 47 00 BF 22 4F 05 46 23 4A 24 4B 0C 46 80 21')
+        # IPENode::UpdateClock: budget the IPE clock for 60 fps, the HAL gets
+        # no session parameters, and raise the frame overhead factor from
+        # 1.2 to 1.8 for preview and video at 60 fps
+        .sig_replace('56 F8 00 A0 BA F1 00 0F D0 46 08 BF 4F F0 1E 08 A0 68 02 EE',
+                     '56 F8 00 A0 4F F0 3C 08 C2 46 00 BF 00 BF 00 BF A0 68 02 EE')
+        .sig_replace('34 F2 8C F8 86 7E 2B 00 9A 99 99 3F 5C 8F 42 3F',
+                     '34 F2 8C F8 86 7E 2B 00 66 66 E6 3F 5C 8F 42 3F'),
+    # Take the 60 fps sensor mode for 16:9 sessions, and for 4:3 ones up to
+    # 2016 wide, instead of only when htc.camera.Fast_video_mode is set
+    'vendor/lib/hw/com.qti.chi.override.so': blob_fixup()
+        .sig_replace('C0 EF 50 00 4C 20 B4 A9 0A 46 42 F9 C0 0A 42 F9 8F 0A 01 F1 40 02 42 F9 CF 0A 01 F1 30 02 42 F9 CF 0A 01 F1 20 02 42 F9 CF 0A 01 F1 10 02 42 F9 CF 0A 9C AA 02 F1 40 03 43 F9 CF 0A 02 F1 30 03 43 F9 CF 0A 02 F1 20 03 43 F9',
+                     '7C 98 D0 ED 06 0B BD EE E0 0B 10 EE 10 3A 3C 2B 00 F3 C1 80 01 68 42 68 01 EB C1 03 A3 EB 02 13 93 42 02 DC D3 42 80 F2 94 80 B1 F5 FC 6F 00 F3 B2 80 01 EB 41 03 A3 EB 82 03 93 42 00 F3 AB 80 D3 42 C0 F2 A8 80 00 F0 84 B8'),
+    # No frame length margin over the exposure, a 1/60 s exposure would
+    # stretch the frame and drop the rate under 60 fps
+    'vendor/lib/camera/com.qti.sensormodule.sony_imx351.bin': blob_fixup()
+        .sig_replace('00 00 00 00 00 00 30 40 33 33 33 33 33 B3 2F 40 14 00 00 00 E8 FF 00 00',
+                     '00 00 00 00 00 00 30 40 33 33 33 33 33 B3 2F 40 00 00 00 00 FC FF 00 00'),
+    'vendor/lib/camera/com.qti.sensormodule.sony_imx363.bin': blob_fixup()
+        .sig_replace('00 00 00 00 00 00 20 40 00 00 00 00 00 00 20 40 14 00 00 00 E8 FF 00 00',
+                     '00 00 00 00 00 00 20 40 00 00 00 00 00 00 20 40 00 00 00 00 FC FF 00 00'),
     'vendor/lib/hw/audio.primary.sdm845.so': blob_fixup()
         .add_needed('libprocessgroup.so')
         .replace_needed('libtinycompress_vendor.so', 'libtinycompress.so'),
