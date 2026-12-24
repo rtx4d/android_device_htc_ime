@@ -32,3 +32,8 @@
 
 # Vibrator
 /sys/devices/platform/soc/890000\.i2c/i2c-15/15-0048/leds/vibrator(/.*)?                               u:object_r:sysfs_vibrator:s0
+
+# Sensor hub
+/data/vendor/sensor(/.*)?                                                                              u:object_r:sensors_vendor_data_file:s0
+/dev/nanohub(_comms)?                                                                                  u:object_r:sensors_device:s0
+/vendor/bin/nanoapp_cmd                                                                                u:object_r:nanoapp_cmd_exec:s0

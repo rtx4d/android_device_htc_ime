@@ -21,3 +21,6 @@ genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/cancel_force_reset  u:o
 genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/double_tap  u:object_r:sysfs_sensor_hub:s0
 genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/edge_thd  u:object_r:sysfs_sensor_hub:s0
 genfscon sysfs /devices/virtual/htc_sensorhub/sensor_hub/gesture_control  u:object_r:sysfs_sensor_hub:s0
+
+genfscon sysfs /android_touch  u:object_r:sysfs_touchpanel:s0
+genfscon sysfs /devices/virtual/nanohub/nanohub  u:object_r:sysfs_nanohub:s0

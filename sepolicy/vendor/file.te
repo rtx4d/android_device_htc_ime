@@ -20,6 +20,7 @@ type camera_eeprom_device, dev_type;
 type sysfs_light_sensor, sysfs_type, fs_type;
 
 # Sensor hub
+type sysfs_nanohub, sysfs_type, fs_type;
 type sysfs_sensor_hub, sysfs_type, fs_type;
 
 # Proximity Sensor
