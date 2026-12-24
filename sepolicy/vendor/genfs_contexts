@@ -7,6 +7,7 @@ genfscon sysfs /devices/platform/soc/4080000.qcom,mss/subsys7/restart_level    u
 genfscon sysfs /devices/platform/soc/5c00000.qcom,ssc/subsys5/restart_level    u:object_r:sysfs_ssr_toggle:s0
 genfscon sysfs /devices/platform/soc/8300000.qcom,turing/subsys6/restart_level u:object_r:sysfs_ssr_toggle:s0
 genfscon sysfs /devices/platform/soc/a88000.i2c/i2c-0/0-0030/leds              u:object_r:sysfs_leds:s0
+genfscon sysfs /devices/platform/soc/a8c000.i2c/i2c-2/2-0059/leds/vibrator     u:object_r:sysfs_vibrator:s0
 genfscon sysfs /devices/platform/soc/aae0000.qcom,venus/subsys1/restart_level  u:object_r:sysfs_ssr_toggle:s0
 genfscon sysfs /devices/platform/soc/ae00000.qcom,mdss_mdp/idle_state          u:object_r:sysfs_graphics:s0
 genfscon sysfs /devices/platform/soc/soc:qcom,ipa_fws/subsys2/restart_level    u:object_r:sysfs_ssr_toggle:s0

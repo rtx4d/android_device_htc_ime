@@ -30,9 +30,6 @@
 /bt_firmware(/.*)?                                                                                     u:object_r:vendor_firmware_file:s0
 /persist(/.*)?                                                                                         u:object_r:mnt_vendor_file:s0
 
-# Vibrator
-/sys/devices/platform/soc/890000\.i2c/i2c-15/15-0048/leds/vibrator(/.*)?                               u:object_r:sysfs_vibrator:s0
-
 # Sensor hub
 /data/vendor/sensor(/.*)?                                                                              u:object_r:sensors_vendor_data_file:s0
 /dev/nanohub(_comms)?                                                                                  u:object_r:sensors_device:s0
