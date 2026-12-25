@@ -35,24 +35,25 @@ constexpr Variant kVariants[] = {
 struct Sku {
     const char* cid;
     const char* sku;
+    const char* antibanding;
 };
 
 constexpr Sku kSkus[] = {
     // EMEA
-    {"HTC__001", "00401"}, {"HTC__002", "00401"}, {"HTC__034", "00401"},
-    {"HTC__J15", "00401"}, {"HTC__M27", "00401"},
+    {"HTC__001", "00401", "50"}, {"HTC__002", "00401", "50"}, {"HTC__034", "00401", "50"},
+    {"HTC__J15", "00401", "50"}, {"HTC__M27", "00401", "50"},
     // Russia
-    {"HTC__A07", "00411"},
+    {"HTC__A07", "00411", "50"},
     // US unlocked
-    {"BS_US001", "00617"},
+    {"BS_US001", "00617", "60"},
     // Taiwan, Asia
-    {"HTC__621", "00709"}, {"HTC__626", "00709"},
+    {"HTC__621", "00709", "60"}, {"HTC__626", "00709", "60"},
     // Hong Kong
-    {"HTC__622", "00708"},
+    {"HTC__622", "00708", "50"},
     // India, Singapore, SEA
-    {"HTC__060", "00400"}, {"HTC__059", "00400"}, {"HTC__039", "00400"},
+    {"HTC__060", "00400", "50"}, {"HTC__059", "00400", "50"}, {"HTC__039", "00400", "50"},
     // China
-    {"HTCCN701", "01405"},
+    {"HTCCN701", "01405", "50"},
 };
 
 void OverrideProperty(const std::string& name, const std::string& value) {
@@ -108,13 +109,18 @@ void vendor_load_properties() {
     }
 
     std::string sku;
+    std::string antibanding;
     for (const auto& s : kSkus) {
         if (cid == s.cid) {
             sku = s.sku;
+            antibanding = s.antibanding;
             break;
         }
     }
-    if (sku.empty() && mid == "2Q5530000") sku = "01405";
+    if (sku.empty() && mid == "2Q5530000") {
+        sku = "01405";
+        antibanding = "50";
+    }
 
     const bool exodus = IsExodus();
     const std::string ime_name = std::string("ime") + variant->suffix;
@@ -139,6 +145,9 @@ void vendor_load_properties() {
     OverrideProperty("ro.cid", cid);
     OverrideProperty("persist.radio.multisim.config", variant->dual_sim ? "dsds" : "ssss");
     OverrideProperty("ro.telephony.default_network", variant->dual_sim ? "22,22" : "22");
+    if (!antibanding.empty()) {
+        OverrideProperty("persist.camera.antibanding", antibanding);
+    }
 
     LOG(INFO) << (exodus ? "HTC Exodus 1" : "HTC U12+") << " variant: " << device << " sku "
               << (sku.empty() ? "unknown" : sku) << " (mid " << mid << ", cid " << cid << ")";
